@@ -19,7 +19,13 @@
 <a class="skip" href="#main">Skip to content</a>
 <main id="main">
 <section class="open"><div class="wrap">
-<div class="head"><h1>A customer sends a screenshot. The assistant answers from your sheet.</h1><p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own system. Press the buttons to play a customer. Every product, name, price and receipt here is a sample, and no real message is sent.</p></div>
+<div class="fly" id="fly" aria-hidden="true"><svg viewBox="0 0 440 300" width="440" height="300">
+<g class="ly l1"><g class="it" transform="translate(40 30)"><path d="M0 0h120v190l-10 8-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8-10-8z" fill="#fcf8ea" stroke="#231d14" stroke-width="3"/><path d="M16 26h60M16 46h88M16 66h70M16 100h88M16 120h50M16 150h88" stroke="#231d14" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+<g class="it" transform="translate(280 150) rotate(8)"><rect width="130" height="96" fill="#b98f55" stroke="#231d14" stroke-width="3"/><rect x="52" width="26" height="96" fill="#e7d3a6"/><path d="M0 40h130" stroke="#231d14" stroke-width="2" opacity=".4"/></g></g>
+<g class="ly l2"><g class="it" transform="translate(170 20)"><path d="M0 0h130a10 10 0 0 1 10 10v50a10 10 0 0 1-10 10H34l-20 18V70H10A10 10 0 0 1 0 60z" fill="#fff" stroke="#231d14" stroke-width="3"/><path d="M16 22h96M16 42h64" stroke="#231d14" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+<g class="it" transform="translate(262 110)"><path d="M0 10a10 10 0 0 1 10-10h110a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10h-4v16l-18-16H10A10 10 0 0 1 0 46z" fill="#d4f0bd" stroke="#231d14" stroke-width="3"/><path d="M16 20h70M16 36h40" stroke="#231d14" stroke-width="5" stroke-linecap="round" opacity=".55"/><path d="M96 38l6 6 12-14" stroke="#2a8fd8" stroke-width="4" fill="none"/></g></g>
+<g class="ly l3"><g class="it" transform="translate(150 150) rotate(-6)"><rect width="84" height="70" fill="#c99a5b" stroke="#231d14" stroke-width="3"/><path d="M42 0v70M0 35h84" stroke="#0d6b4a" stroke-width="8"/></g>
+<g class="it" transform="translate(350 20) rotate(6)"><rect width="76" height="130" rx="14" fill="#161b17"/><rect x="6" y="6" width="64" height="22" rx="8" fill="#0d6b4a"/><rect x="6" y="34" width="64" height="90" rx="6" fill="#ece1c8"/><rect x="12" y="42" width="38" height="16" rx="5" fill="#fff"/><rect x="26" y="64" width="38" height="16" rx="5" fill="#d4f0bd"/></g></g></svg></div><div class="head"><h1>A customer sends a screenshot. The assistant answers from your sheet.</h1><p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own system. Press the buttons to play a customer. Every product, name, price and receipt here is a sample, and no real message is sent.</p></div>
 <noscript><p class="nojs">The preview needs JavaScript. The plan below does not.</p></noscript>
 <div class="desk needs-js">
 <div class="left">
@@ -36,14 +42,22 @@
 <section class="slip q" aria-label="Team queue"><h2>Team queue</h2><p class="empty" id="q0">Nothing waiting. Receipts and handovers land here.</p><ul id="q"></ul></section>
 </div></div></div></section>
 <section class="cred"><div class="wrap"><p><b>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, IIT Kharagpur Computer Science.</b></p></div></section>
-<section class="trip" id="trip"><div class="wrap"><h2>What happens to one payment receipt</h2><p class="lead">Scroll to follow a receipt photo from the customer's phone to your team.</p>
-<div class="lane" id="lane"><div class="rail" aria-hidden="true"></div><div class="pkt" id="pkt" aria-hidden="true">Receipt photo</div>
-<ol class="stops"><li class="stop"><span class="node" aria-hidden="true"></span><h3>Customer sends the photo</h3><p>A bank app screenshot or a photo of paper, on WhatsApp, any hour.</p></li>
-<li class="stop"><span class="node" aria-hidden="true"></span><h3>A vision model reads it</h3><p>Amount, date and transaction reference come out as three fields.</p></li>
-<li class="stop"><span class="node" aria-hidden="true"></span><h3>Google Sheets checks it</h3><p>The order row is found, the amount compared, and the reference looked up in every earlier receipt.</p></li>
-<li class="stop"><span class="node" aria-hidden="true"></span><h3>Your team decides</h3><p>A card with the fields and any flags. The order stays pending until a person confirms the payment.</p></li></ol></div></div></section>
+<section class="trip" id="trip"><div class="wrap"><h2>What happens to one payment receipt</h2><p class="lead">Scroll to follow one receipt. Scroll back up to rewind it.</p>
+<div class="stage" id="stage">
+<div class="mph" id="mph"><div class="mph-top"><span class="av2"></span><b>Sample shop</b></div><div class="mph-body">
+<div class="mb me" id="m1"><span id="m1t">Here is my payment receipt</span> <span class="tick" id="tick">&#10003;&#10003;</span></div>
+<div class="slot"><div class="mb bot dotsb only-motion" id="dots"><i></i><i></i><i></i></div><div class="mb bot" id="m2">Thanks. That reference was already used on SO-1001, so the order stays pending.</div></div>
+<div class="mb me" id="m3">Can I pay half now and half next month?</div></div></div>
+<div class="mid"><div class="sh"><table><thead><tr><th>Order</th><th>Amount</th><th>Date</th><th>Reference</th><th>Status</th></tr></thead><tbody><tr><td data-l="Order">SO-1001</td><td class="cv" data-l="Amount">$48.00</td><td class="cv" data-l="Date">01/12/2026</td><td class="cv" id="cref" data-l="Reference">TX48201937</td><td id="sst" data-l="Status">pending, flagged</td></tr></tbody></table><div class="stamp only-motion" id="stamp">Reference already used</div></div>
+<div class="rcp" id="rcp"><div class="strip"><b>Bank transfer (sample)</b></div><div class="strip rw" id="r1"><span>Amount</span><span>$48.00</span></div><div class="strip rw" id="r2"><span>Date</span><span>01/12/2026</span></div><div class="strip rw" id="r3"><span>Ref</span><span>TX48201937</span></div><div class="scanl only-motion" id="scanl"></div></div></div>
+<div class="rt"><div class="lanes"><div class="lane" id="l1"><h3>Awaiting payment</h3></div><div class="lane" id="l2"><h3>Pending team review</h3><div class="ocard" id="ocard"><b>SO-1001</b><span>2 x Cotton scarf, $48.00</span></div></div></div>
+<div class="tq"><h3>Team queue</h3><ul><li id="q1">Payment flagged: reference already used</li><li id="q2">Handover: asks to pay in two parts</li></ul></div></div>
+<div class="fb only-motion" id="fb">Receipt photo</div><div class="chip only-motion">$48.00</div><div class="chip only-motion">01/12/2026</div><div class="chip only-motion">TX48201937</div><div class="dupe only-motion" id="dupe">Same receipt again</div>
+</div>
+<ol class="caps" id="caps"><li><b>1</b> The customer types and sends a receipt photo, any hour.</li><li><b>2</b> The photo unfolds and a vision model reads it line by line.</li><li><b>3</b> Amount, date and reference land in the order row of the sheet.</li><li><b>4</b> A repeated reference is stamped. The order waits in the pending lane.</li><li><b>5</b> A question the assistant cannot answer jumps to the team queue with a summary.</li></ol></div></section>
 <section class="roll"><div class="wrap"><h2>What you get</h2>
-<div class="tape"><ol>
+<div class="tl" id="tl"><p class="tl-h">The 8 days</p><div class="rail2" aria-hidden="true"></div><ol class="days"><li><span class="dl">Day </span>1</li><li><span class="dl">Day </span>2</li><li><span class="dl">Day </span>3</li><li><span class="dl">Day </span>4</li><li><span class="dl">Day </span>5</li><li><span class="dl">Day </span>6</li><li><span class="dl">Day </span>7</li><li><span class="dl">Day </span>8</li></ol><div class="bars"><div class="bar"><i class="fill"></i><b>USD 70</b><span>Catalog and questions</span></div><div class="bar"><i class="fill"></i><b>USD 100</b><span>Orders and receipts</span></div><div class="bar"><i class="fill"></i><b>USD 70</b><span>Support and handover</span></div></div></div>
+<div class="printer"><div class="tape"><ol>
 <li><h3>Product questions from your sheet</h3><p>Customers type, pick from the WhatsApp catalog, or send a photo or screenshot. The assistant finds the product and reads price and stock from Google Sheets. If it is not in the sheet, it says so and never invents one.</p></li>
 <li><h3>Orders in Google Sheets</h3><p>It confirms items and quantities, writes the order row and shares your payment instructions.</p></li>
 <li><h3>Receipts read and linked</h3><p>Amount, date and reference are pulled from each receipt and linked to the order. Reused references, wrong amounts and wrong dates are flagged.</p></li>
@@ -55,7 +69,7 @@
 <li class="pay"><span class="day">Days 1 to 3</span><h3>Catalog and product questions</h3><p>Answers from Google Sheets, including photos and screenshots, on a live test number.</p><b>USD 70</b></li>
 <li class="pay"><span class="day">Days 4 to 6</span><h3>Orders and receipts</h3><p>Orders recorded in Google Sheets with payment instructions. Receipts read for amount, date and reference, linked to the order, with duplicate reference checks. Orders stay pending until the team confirms.</p><b>USD 100</b></li>
 <li class="pay"><span class="day">Days 7 to 8</span><h3>Support and handover</h3><p>Support answers, handover to a team member, and a live test on your own number.</p><b>USD 70</b></li>
-<li class="pay tot"><h3>Total for the project, 8 days</h3><b>USD 240</b></li></ol></div>
+<li class="pay tot"><h3>Total for the project, 8 days</h3><b>USD 240</b></li></ol></div></div>
 <p class="risk">You release each milestone after testing it on WhatsApp yourself.</p></div></section>
 <section class="costs"><div class="wrap"><h2>What it costs to run</h2><p>Two costs sit outside the USD 240. Meta may charge for some WhatsApp messages. The AI model has a small running cost for each photo and message it reads. Both are billed to your own Meta and AI accounts, so you see every charge and can set limits there. I do not add a mark-up.</p></div></section>
 <section class="worry"><div class="wrap"><h2>After launch</h2><div class="qa">
