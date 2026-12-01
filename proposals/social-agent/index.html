@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f3ecdc">
+<title>A plan for your Facebook and Instagram agent</title>
+<meta name="description" content="A concept and plan for an AI agent that reads your Facebook and Instagram posts, writes drafts in your style, waits for your approval and publishes through Meta's official API, with a working sample.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400..800&family=Unbounded:wght@600;800&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+
+<section class="open" id="open"><div class="wrap open-in">
+<div class="head">
+<h1>Your pages already show how you sound. The agent reads them first, then writes the next post.</h1>
+<p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own system. Below is a working sample on a made-up bakery: its past posts, what the agent learns from them, ten drafts and a calendar. Every post, name and number in the sample is invented, and nothing is sent anywhere.</p>
+<p class="go"><a class="btn" href="#studio">Try the sample</a><a class="btn alt" href="#plan">See the plan and price</a></p>
+</div>
+<div class="art" id="art" aria-hidden="true">
+<svg viewBox="0 0 460 420" width="460" height="420">
+<g class="ly l1"><g class="fan" transform="translate(40 70) rotate(-9)"><rect width="170" height="212" fill="#fffaf0" stroke="#1a1730" stroke-width="3"/><rect x="14" y="14" width="142" height="110" fill="#ffd23a"/><path d="M14 146h110M14 164h80M14 182h96" stroke="#1a1730" stroke-width="6" stroke-linecap="round" opacity=".5"/></g>
+<g class="fan" transform="translate(262 40) rotate(8)"><rect width="170" height="212" fill="#fffaf0" stroke="#1a1730" stroke-width="3"/><rect x="14" y="14" width="142" height="110" fill="#2f4bff"/><circle cx="85" cy="70" r="34" fill="#fffaf0"/><path d="M14 146h110M14 164h80M14 182h96" stroke="#1a1730" stroke-width="6" stroke-linecap="round" opacity=".5"/></g></g>
+<g class="ly l2"><g class="main"><rect x="112" y="48" width="244" height="316" fill="#fffaf0" stroke="#1a1730" stroke-width="3"/>
+<g class="reg"><g class="rp"><circle cx="234" cy="148" r="70" fill="#ff5c93"/></g>
+<g class="rb"><path d="M126 232c30-26 60-26 90 0s60 26 90 0 36-14 36-14v66H126z" fill="#2f4bff"/></g>
+<g class="ry"><path d="M170 212c0-40 126-40 126 0 0 14-8 20-20 20h-86c-12 0-20-6-20-20z" fill="#ffd23a"/></g></g>
+<path d="M130 308h150M130 328h104" stroke="#1a1730" stroke-width="7" stroke-linecap="round" opacity=".55"/><path d="M130 348h20" stroke="#ff5c93" stroke-width="7" stroke-linecap="round"/></g></g>
+</svg>
+<span class="tag t1">Sample draft</span><span class="tag t2">#sourdough</span><span class="tag t3">Sat 11 am</span><span class="tag t4">Approved</span>
+</div>
+</div></section>
+
+<section class="studio" id="studio"><div class="wrap">
+<h2>Try it on a sample page</h2>
+<p class="lead">The page below is a made-up bakery with a Facebook Page and an Instagram account. Press the buttons in order, or in any order you like. Nothing is saved or sent.</p>
+<noscript><p class="nojs">The sample needs JavaScript. The plan and price below do not.</p></noscript>
+<div class="needs-js">
+<div class="card step1"><div class="card-h"><h3>1. Past posts, sample</h3><button class="btn sm" id="read" type="button">Let the agent read all 18</button></div>
+<p class="ctr" id="ctr" role="status">Not read yet. Press the button, or pick any post to see its text.</p>
+<div class="wall" id="wall" role="group" aria-label="Eighteen sample posts"></div>
+<p class="peek" id="peek" aria-live="polite">Pick a post to see what it said.</p></div>
+
+<div class="card step2" id="learn"><div class="card-h"><h3>2. What it learned</h3></div>
+<p class="empty" id="learn0">Nothing yet. The agent reads the posts first.</p>
+<div class="learned" id="learned" hidden>
+<div class="lc"><h4>Tone</h4><ul id="tone" class="why"></ul><p class="small">Words it keeps coming back to</p><p class="words" id="topwords"></p></div>
+<div class="lc"><h4>Topics</h4><ul id="topics" class="bars"></ul></div>
+<div class="lc"><h4>Best times</h4><div id="times"></div><p class="small">Score is likes plus three times the comments, averaged for posts at that day and hour.</p></div>
+<div class="lc"><h4>Hashtags</h4><div id="tags"></div></div>
+<div class="lc wide"><h4>Caption length in words</h4><div id="lens"></div></div>
+</div></div>
+
+<div class="two">
+<div class="card step3"><div class="card-h"><h3>3. Drafts for you to judge</h3><button class="btn sm" id="write" type="button">Write ten drafts</button></div>
+<p class="empty" id="draft0">Nothing yet. Press the button and the agent reads the posts first.</p>
+<div id="deck" hidden>
+<div class="dots" id="dots" role="group" aria-label="Drafts"></div>
+<article class="draft" id="dcard" aria-live="polite">
+<p class="meta"><b id="dpage"></b><span id="dtopic"></span><em>Sample draft</em></p>
+<p class="cap" id="dcap"></p>
+<form id="dedit" hidden><label class="vh" for="dta">Edit the caption</label><textarea id="dta" rows="5" maxlength="2200"></textarea><div class="row"><button class="btn sm" type="submit">Save my edit</button><button class="btn sm alt" type="button" id="dcancel">Cancel</button></div></form>
+<p class="brief" id="dbrief"></p>
+<p class="state" id="dstate"></p>
+<div class="row" id="dbtn"><button class="btn sm" type="button" data-a="approve">Approve</button><button class="btn sm alt" type="button" data-a="edit">Edit</button><button class="btn sm alt bad" type="button" data-a="reject">Reject</button><button class="btn sm alt" type="button" data-a="undo" hidden>Undo</button></div>
+</article>
+<div class="row nav"><button class="btn sm alt" type="button" id="prev">Previous draft</button><button class="btn sm alt" type="button" id="next">Next draft</button></div>
+</div></div>
+
+<div class="card step4"><div class="card-h"><h3>4. Calendar for the next two weeks</h3><button class="btn sm alt" id="reset" type="button">Start over</button></div>
+<p class="empty" id="cal0">Approve a draft and it takes the best free time for its page.</p>
+<div class="auto"><label class="sw"><input type="checkbox" id="auto" role="switch"><span class="knob" aria-hidden="true"></span><span>Auto-post after 1 week of approvals</span></label>
+<p class="small" id="autonote">Off. Every post waits for your approval.</p>
+<div class="ramp" aria-hidden="true"><i class="r1"></i><i class="r2"></i></div></div>
+<div class="cal" id="cal" role="table" aria-label="Sample calendar for the next two weeks"></div>
+</div></div>
+</div>
+</div></section>
+
+<section class="cred"><div class="wrap"><p><b>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, IIT Kharagpur Computer Science.</b></p></div></section>
+
+<section class="trip" id="belt"><div class="wrap"><h2>One post, from your page back to your page</h2><p class="lead">Scroll to follow one draft along the belt. Scroll back up to rewind it.</p>
+<div class="line" id="line">
+<div class="st" id="s1"><h3>Read</h3><div class="mini" id="mini"><i></i><i></i><i></i><i></i><i></i><i></i><u class="sweep only-motion" id="sweep"></u></div><ul class="chips" id="chips"><li>short sentences</li><li>asks a question</li><li>Sat 11 am</li></ul></div>
+<div class="st" id="s2"><h3>Write</h3><div class="dk" id="dk2"><div class="lay lp"></div><div class="lay lb"></div><div class="lay ly2"></div><div class="paper"><p id="tcap">Saturday sourdough is out of the oven. Fresh and warm. Who wants first pick?</p></div></div></div>
+<div class="st" id="s3"><h3>You decide</h3><div class="dk" id="dk3"><div class="slot" id="slot3"></div><div class="stamp" id="stampA">Approved</div></div><div class="rej" id="rej"><span>Draft 2</span><s>Rejected</s></div></div>
+<div class="st" id="s4"><h3>Calendar</h3><ol class="week" id="week"><li>Mon</li><li>Tue</li><li>Wed</li><li class="best">Thu<b class="landed" id="landed">7 pm</b></li><li>Fri</li><li class="best">Sat</li><li>Sun</li></ol></div>
+<div class="st" id="s5"><h3>Both pages</h3><div class="pages"><div class="pg" id="pgf"><b>Facebook</b><span class="pub" id="pubf">Posted</span></div><div class="pg" id="pgi"><b>Instagram</b><span class="pub" id="pubi">Posted</span></div></div><div class="gate" id="gate"><i class="boom"></i><span>Meta official API</span></div></div>
+<div class="trav only-motion" id="trav">Draft 1</div><div class="cp only-motion" id="cpf">Draft 1</div><div class="cp only-motion" id="cpi">Draft 1</div>
+</div>
+<ol class="caps" id="caps"><li><b>1</b> The agent reads your past posts and keeps the tone, topics, hashtags and best times.</li><li><b>2</b> It writes a draft and an image brief in that style.</li><li><b>3</b> You approve, edit or reject. A rejection never goes out.</li><li><b>4</b> An approved draft takes the best free time for its page.</li><li><b>5</b> At that time it posts through Meta's official API.</li></ol></div></section>
+
+<section class="roll" id="plan"><div class="wrap"><h2>What you get</h2>
+<div class="tl" id="tl"><p class="tl-h">The 5 days</p><div class="rail2" aria-hidden="true"></div><ol class="days"><li><span class="dl">Day </span>1</li><li><span class="dl">Day </span>2</li><li><span class="dl">Day </span>3</li><li><span class="dl">Day </span>4</li><li><span class="dl">Day </span>5</li></ol>
+<div class="bars"><div class="bar b1"><i class="fill"></i><b data-n="1700">INR&nbsp;1,700</b><span>Read and ten drafts</span></div><div class="bar b2"><i class="fill"></i><b data-n="2100">INR&nbsp;2,100</b><span>Approval and publishing</span></div><div class="bar b3"><i class="fill"></i><b data-n="1200">INR&nbsp;1,200</b><span>Schedule and handover</span></div></div></div>
+<ol class="sheets" id="sheets">
+<li class="sheet"><h3>It reads what you have already posted</h3><p>Captions, hashtags, post times, topics, and the like and comment counts on both your Facebook Page and your Instagram account. It learns your tone, your best days and how long your captions run.</p></li>
+<li class="sheet"><h3>Ten sample drafts in your style</h3><p>Each has a caption and an image brief. You judge them before anything else is built on top.</p></li>
+<li class="sheet"><h3>An approval step</h3><p>Every draft waits for you to approve, edit or reject it. Nothing is posted that you have not approved.</p></li>
+<li class="sheet"><h3>Publishing to both pages</h3><p>Through Meta's official API, to your Facebook Page and your Instagram account, at the best time for each page.</p></li>
+<li class="sheet mine"><h3>Your part</h3><p>Access to your Facebook Page and Instagram Business or Creator account by Meta login, and your brand notes.</p></li>
+<li class="sheet"><h3>Included</h3><p>30 days of fixes and a short guide.</p></li>
+<li class="sheet pay"><span class="day">Days 1 to 2</span><h3>Content read and ten sample drafts</h3><p>The agent reads your content and writes ten drafts in your page's style.</p><b>INR&nbsp;1,700</b></li>
+<li class="sheet pay"><span class="day">Days 3 to 4</span><h3>Approval step and publishing</h3><p>Approve, edit or reject, then publishing to both pages through the official Meta API.</p><b>INR&nbsp;2,100</b></li>
+<li class="sheet pay"><span class="day">Day 5</span><h3>Schedule and handover</h3><p>The posting schedule, handover and a short guide.</p><b>INR&nbsp;1,200</b></li>
+<li class="sheet pay tot"><h3>Total for the project, 5 days</h3><b>INR&nbsp;5,000</b></li>
+</ol></div></section>
+
+<section class="worth" id="worth"><div class="wrap worth-in"><div><h2>Your budget is INR&nbsp;1,500 to 12,500. I ask INR&nbsp;5,000.</h2>
+<p>For that you get an agent that reads both pages, writes in your voice, waits for your approval and posts to both pages, plus 30 days of fixes and a short guide. The risk is mine. You release each milestone only after you have tested it on your own pages, so if a step is not right, you do not pay for it. You can also see the idea working above before you spend anything.</p></div>
+<div class="range" id="range" aria-hidden="true"><div class="track"><i class="fillr"></i></div><span class="e1">INR&nbsp;1,500</span><span class="e2">INR&nbsp;12,500</span><div class="pin" id="pin"><b>INR&nbsp;5,000</b><u></u></div></div></div></section>
+
+<section class="runs" id="runs"><div class="wrap"><div class="runs-t"><h2>Posting uses Meta's official API</h2>
+<p>That means the agent can only do what Meta allows, and you decide what that is. When you log in with Meta, you see the permissions the agent asks for and you approve them. Your Instagram account needs to be a Business or Creator account linked to your Facebook Page.</p>
+<p>The AI model that writes captions is billed to your own account, so you see every charge and I add no mark-up.</p></div>
+<div class="perm" id="perm" aria-label="Permissions you approve, a concept"><h3>Permissions you approve</h3><ul><li><span>Read your posts and their counts</span><i class="swt"><b></b></i></li><li><span>Publish to your Facebook Page</span><i class="swt"><b></b></i></li><li><span>Publish to your Instagram account</span><i class="swt"><b></b></i></li></ul><p class="small">A sketch of the idea. Meta's own screen looks different.</p></div></div></section>
+
+<section class="worry"><div class="wrap faq"><div><h2>Questions other bidders asked</h2><div class="qa">
+<details><summary>Only new posts, or comments and messages too?</summary><p>The price covers new posts on both pages. Replying to comments and messages is a separate step that I would add if you want it. I would rather ask than guess, so the question is at the end of this page.</p></details>
+<details><summary>Which data does it learn from?</summary><p>Your posts on both pages: captions, hashtags, post times, and the like and comment counts. It does not read private messages.</p></details>
+<details><summary>Drafts for approval, or auto-post?</summary><p>Drafts for approval first. Nothing goes out until you approve it. The sample above shows a switch that lets topics you approved without edits post by themselves after a week. We can turn that on at handover if you want it, and you can switch it off at any time.</p></details>
+<details><summary>What if a draft is off?</summary><p>You edit it or reject it. A rejected topic stays on approval, so the agent does not post it by itself later.</p></details>
+<details><summary>What if Meta changes something?</summary><p>Meta changes its API from time to time. Fixes in the 30 days after handover are included.</p></details>
+<details><summary>Who owns it?</summary><p>You get the code and the short guide, and any developer can look after it later.</p></details></div></div>
+<div class="inc"><div><h3>Included</h3><ul><li>Content read and ten sample drafts</li><li>Approval step</li><li>Publishing to both pages</li><li>Schedule and handover</li><li>30 days of fixes and a short guide</li></ul></div><div><h3>Not included</h3><ul><li>Replying to comments and messages, unless you say yes below</li><li>AI model usage charges</li></ul></div></div></div></section>
+
+<section class="closing"><i class="dc d1" aria-hidden="true"></i><i class="dc d2" aria-hidden="true"></i><i class="dc d3" aria-hidden="true"></i><div class="wrap"><h2>Should the agent also reply to comments, or only post?</h2><a class="reply" href="https://www.freelancer.com/projects/ai-chatbot/want-create-agent-manage-Instagram/details">Reply on Freelancer</a></div></section>
+</main>
+<footer><div class="wrap"><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;AI agent for Social Media management of both FB and Insta&rdquo;. A concept made for this post, not the client's system. Every page, post, name and number inside the sample is invented. Nothing is posted anywhere.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../shared/base.js" defer></script>
+<script src="logic.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
