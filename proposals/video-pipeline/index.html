@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101114">
+<title>A plan for your AI video editing</title>
+<meta name="description" content="A concept and plan for a folder where raw footage goes in and a cut, captioned, cleaned-up video comes out, with a working sample on made-up clip data.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+
+<section class="open" id="open"><div class="wrap open-in">
+<div class="head">
+<h1>Drop the footage in a folder. Get back a cut, captioned video ready to post.</h1>
+<p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own footage. Below is a working sample on a made-up clip. It finds the silences and the ums, cuts them, captions what is left and lists the files you would get. The cutting logic runs in your browser as a simulation on invented sample data. It is not a real AI model.</p>
+<p class="go"><a class="btn" href="#try">Try the sample</a><a class="btn alt" href="#plan">See the plan and price</a></p>
+</div>
+<div class="art" id="art" aria-hidden="true">
+<svg viewBox="0 0 480 440" width="480" height="440">
+<g class="far"><rect x="20" y="330" width="440" height="84" rx="6" fill="#1b1d22" stroke="#3a3d46" stroke-width="2"/>
+<rect class="hc c1" x="34" y="346" width="150" height="24" rx="3" fill="#3a6df0"/><rect class="hc c2" x="190" y="346" width="120" height="24" rx="3" fill="#3a6df0"/><rect class="hc c3" x="316" y="346" width="128" height="24" rx="3" fill="#3a6df0"/>
+<rect class="hc c1" x="34" y="376" width="150" height="22" rx="3" fill="#2fbf9b"/><rect class="hc c2" x="190" y="376" width="120" height="22" rx="3" fill="#2fbf9b"/><rect class="hc c3" x="316" y="376" width="128" height="22" rx="3" fill="#2fbf9b"/></g>
+<g class="mid"><g class="body"><rect x="58" y="150" width="340" height="170" rx="6" fill="#f1efe8"/><rect x="58" y="150" width="340" height="38" fill="#101114"/>
+<text x="76" y="176" font-family="IBM Plex Mono,monospace" font-size="18" font-weight="500" fill="#ffb000">SCENE 01   TAKE 03</text>
+<path d="M76 222h150M76 252h200M76 282h110" stroke="#101114" stroke-width="8" stroke-linecap="round" opacity=".85"/><text x="200" y="300" font-family="IBM Plex Mono,monospace" font-size="16" fill="#101114">sample clip</text></g>
+<g class="stkw"><g class="stk"><g transform="translate(58 112)"><rect width="340" height="36" rx="4" fill="#101114"/>
+<path d="M18 0h34l-26 36h-34zM86 0h34l-26 36h-34zM154 0h34l-26 36h-34zM222 0h34l-26 36h-34zM290 0h34l-26 36h-34z" fill="#f1efe8"/></g><circle cx="58" cy="148" r="7" fill="#ffb000"/></g></g></g>
+<g class="near"><g class="tg tg1"><rect x="6" y="40" width="190" height="42" rx="4" fill="#ffb000"/><text x="20" y="68" font-family="IBM Plex Mono,monospace" font-size="20" font-weight="500" fill="#101114">00:00:12:05</text></g>
+<g class="tg tg2"><rect x="300" y="86" width="160" height="42" rx="4" fill="#1b1d22" stroke="#ff4438" stroke-width="2"/><text x="316" y="114" font-family="IBM Plex Mono,monospace" font-size="20" fill="#f1efe8" text-decoration="line-through">um, uh</text></g>
+<g class="tg tg3"><rect x="326" y="256" width="146" height="42" rx="4" fill="#2fbf9b"/><text x="342" y="284" font-family="IBM Plex Mono,monospace" font-size="19" font-weight="500" fill="#101114">captions on</text></g></g>
+<g class="rz"><path d="M0 300V424" stroke="#ff4438" stroke-width="3"/><path d="M-9 300h18l-9 14z" fill="#ff4438"/></g>
+</svg>
+</div>
+</div></section>
+<div class="sprock" aria-hidden="true"></div>
+
+<section class="studio" id="try"><div class="wrap">
+<h2>Cut a sample clip</h2>
+<p class="lead">This is a made-up 48 second clip of someone talking about their week, with ums, you knows and silences left in. Drag the tile into the shared folder, or press the button. Nothing is uploaded, and every word and number in it is invented.</p>
+<noscript><p class="nojs">The sample needs JavaScript. With the default settings it cuts 48.5 seconds down to 36.0, makes 14 cuts for pauses and filler words, writes 11 captions and lists three files, an MP4, an SRT and a project file. The plan and price below work without it.</p></noscript>
+<div class="needs-js bay">
+<div class="deck">
+<div class="drop" id="drop">
+<div class="tile-box"><button class="clipt" id="clipt" type="button" aria-label="Sample clip, sample_clip.mp4. Press to cut it, or drag it into the shared folder"><span class="ct-f" aria-hidden="true"></span><b>sample_clip.mp4</b><span>48.5 s, sample</span></button></div>
+<div class="folder" id="folder" aria-label="Shared folder"><svg viewBox="0 0 200 130" aria-hidden="true"><path class="fb" d="M10 24h66l14 14h100v82H10z"/><path class="ff" d="M10 50h180v70H10z"/></svg><p class="fl">Shared folder</p></div>
+</div>
+<div class="ctl">
+<div class="row"><button class="btn" id="go" type="button">Cut the sample</button><label class="chk"><input type="checkbox" id="fil" checked><span>Remove um, uh and you know</span></label></div>
+<label class="sl" for="thr"><span>Cut silences longer than <b id="thv">0.5 s</b></span><input id="thr" type="range" min="0.3" max="2.0" step="0.1" value="0.5"></label>
+<p class="status" id="status" role="status" aria-live="polite">Finished state shown for the default settings. Press the button to watch it run.</p>
+</div>
+</div>
+
+<div class="mon" id="mon"><svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#23262e"/><rect x="220" y="26" width="64" height="86" fill="#2d3a55"/><path d="M220 69h64M252 26v86" stroke="#23262e" stroke-width="3"/><path d="M40 180c0-52 36-66 70-66s70 14 70 66z" fill="#3a3f4b"/><circle cx="110" cy="76" r="30" fill="#c9a98b"/><path d="M82 70c4-30 52-34 56 0-14-14-42-14-56 0z" fill="#171717"/><rect x="262" y="130" width="22" height="50" fill="#1e5a45"/><circle cx="273" cy="124" r="16" fill="#2fbf9b"/></svg>
+<p class="cap" id="cap" aria-live="off"></p><span class="mtag">Sample clip, invented</span><span class="tc" id="tc">0:00.0</span></div>
+
+<div class="tracks" id="tracks" aria-label="Sample timeline">
+<div class="ruler" id="ruler" aria-hidden="true"></div>
+<div class="lane lv"><span class="lab">V1</span><div class="ln" id="lv"></div></div>
+<div class="lane la"><span class="lab">A1</span><div class="ln" id="la"></div></div>
+<div class="lane lc"><span class="lab">CC</span><div class="ln" id="lc"></div></div>
+<div class="rzs" id="rzs" aria-hidden="true"></div><div class="ph" id="ph" aria-hidden="true"></div>
+</div>
+<label class="sl scrub" for="scr"><span>Playhead on the finished cut <b id="scv">0:00.0</b></span><input id="scr" type="range" min="0" max="36" step="0.05" value="0"></label>
+
+<div class="nums" id="nums"></div>
+<div class="two">
+<div class="card"><h3>Cut list</h3><ol class="cl" id="cl"></ol></div>
+<div class="card"><h3>Audio levels</h3><ul class="lv2" id="lvl"></ul><h3 class="h3b">Captions file, first lines</h3><pre class="srt" id="srt" tabindex="0"></pre></div>
+</div>
+<div class="out" id="out"><div class="outf"><svg viewBox="0 0 200 130" aria-hidden="true"><path class="fb" d="M10 24h66l14 14h100v82H10z"/></svg><p class="fl">Output folder</p></div><ul class="files" id="files"></ul></div>
+</div>
+</div></section>
+
+<section class="cred"><div class="wrap"><p><b>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, IIT Kharagpur Computer Science.</b></p></div></section>
+
+<section class="belt" id="belt"><div class="wrap"><h2>One clip, from the folder to the export</h2><p class="lead">Scroll to follow a clip through five steps. Scroll back up to run it in reverse.</p>
+<div class="stage" id="stage">
+<div class="sc s1"><svg viewBox="0 0 900 360" aria-hidden="true"><g class="bin"><path d="M470 40h120l24 28h200v270H470z" fill="#1b1d22" stroke="#ffb000" stroke-width="3"/><text x="496" y="326" font-family="IBM Plex Mono,monospace" font-size="30" fill="#ffb000">shared folder</text></g>
+<g class="fl1"><rect x="30" y="50" width="230" height="70" rx="5" fill="#3a6df0"/><text x="46" y="94" font-family="IBM Plex Mono,monospace" font-size="28" fill="#fff">clip_1.mp4</text></g>
+<g class="fl2"><rect x="30" y="145" width="230" height="70" rx="5" fill="#3a6df0"/><text x="46" y="189" font-family="IBM Plex Mono,monospace" font-size="28" fill="#fff">edit_v2.mp4</text></g>
+<g class="fl3"><rect x="30" y="240" width="230" height="70" rx="5" fill="#f1efe8"/><text x="46" y="284" font-family="IBM Plex Mono,monospace" font-size="28" fill="#101114">script.txt</text></g></svg></div>
+<div class="sc s2"><svg viewBox="0 0 900 360" aria-hidden="true"><g class="vA"><rect x="40" y="90" width="170" height="70" rx="4" fill="#3a6df0"/><rect x="40" y="180" width="170" height="60" rx="4" fill="#12513f"/></g>
+<g class="g1"><rect x="210" y="90" width="70" height="70" fill="#ff4438"/><rect x="210" y="180" width="70" height="60" fill="#ff4438"/></g>
+<g class="vB"><rect x="280" y="90" width="190" height="70" rx="4" fill="#3a6df0"/><rect x="280" y="180" width="190" height="60" rx="4" fill="#12513f"/></g>
+<g class="g2"><rect x="470" y="90" width="110" height="70" fill="#ff4438"/><rect x="470" y="180" width="110" height="60" fill="#ff4438"/></g>
+<g class="vC"><rect x="580" y="90" width="120" height="70" rx="4" fill="#3a6df0"/><rect x="580" y="180" width="120" height="60" rx="4" fill="#12513f"/></g>
+<g class="g3"><rect x="700" y="90" width="40" height="70" fill="#ff4438"/><rect x="700" y="180" width="40" height="60" fill="#ff4438"/></g>
+<g class="vD"><rect x="740" y="90" width="120" height="70" rx="4" fill="#3a6df0"/><rect x="740" y="180" width="120" height="60" rx="4" fill="#12513f"/></g>
+<g class="raz"><path d="M0 60V270" stroke="#f1efe8" stroke-width="4"/><path d="M-14 60h28l-14 22z" fill="#f1efe8"/></g>
+<text x="40" y="326" font-family="IBM Plex Mono,monospace" font-size="30" fill="#f1efe8">48.5 s becomes 36.0 s</text></svg></div>
+<div class="sc s3"><svg viewBox="0 0 900 360" aria-hidden="true"><path d="M40 180H860" stroke="#3a3d46" stroke-width="2"/><path d="M40 90H860" stroke="#ffb000" stroke-width="2" stroke-dasharray="10 8"/><text x="48" y="74" font-family="IBM Plex Mono,monospace" font-size="28" fill="#ffb000">target level</text><g class="wv" id="wv"></g><g class="nz" id="nz"></g></svg></div>
+<div class="sc s4"><svg viewBox="0 0 900 360" aria-hidden="true"><g font-family="Bricolage Grotesque,sans-serif" font-size="34" font-weight="700" fill="#101114"><g class="wd"><rect x="60" y="30" width="150" height="50" rx="4" fill="#f1efe8"/><text x="76" y="65">today</text></g><g class="wd"><rect x="230" y="30" width="80" height="50" rx="4" fill="#f1efe8"/><text x="246" y="65">I</text></g><g class="wd"><rect x="330" y="30" width="140" height="50" rx="4" fill="#f1efe8"/><text x="346" y="65">want</text></g><g class="wd"><rect x="490" y="30" width="80" height="50" rx="4" fill="#f1efe8"/><text x="506" y="65">to</text></g><g class="wd"><rect x="590" y="30" width="140" height="50" rx="4" fill="#f1efe8"/><text x="606" y="65">show</text></g><g class="wd"><rect x="750" y="30" width="110" height="50" rx="4" fill="#f1efe8"/><text x="766" y="65">you</text></g></g>
+<g class="cb"><rect x="190" y="200" width="520" height="120" rx="6" fill="#000" opacity=".85"/><text x="450" y="250" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="34" font-weight="700" fill="#fff">today I want to show</text><text x="450" y="294" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="34" font-weight="700" fill="#ffb000">you how I plan my week.</text></g></svg></div>
+<div class="sc s5"><svg viewBox="0 0 900 360" aria-hidden="true"><text x="40" y="44" font-family="IBM Plex Mono,monospace" font-size="28" fill="#f1efe8">writing the files</text><rect x="40" y="64" width="820" height="40" rx="4" fill="#1b1d22" stroke="#3a3d46" stroke-width="2"/><rect class="pb" x="40" y="64" width="820" height="40" rx="4" fill="#ffb000"/>
+<g class="ff1"><rect x="40" y="150" width="260" height="170" rx="6" fill="#3a6df0"/><text x="60" y="226" font-family="IBM Plex Mono,monospace" font-size="30" fill="#fff">final.mp4</text><text x="60" y="276" font-family="IBM Plex Mono,monospace" font-size="28" fill="#fff">H.264</text></g>
+<g class="ff2"><rect x="320" y="150" width="260" height="170" rx="6" fill="#ffb000"/><text x="340" y="226" font-family="IBM Plex Mono,monospace" font-size="30" fill="#101114">final.srt</text><text x="340" y="276" font-family="IBM Plex Mono,monospace" font-size="28" fill="#101114">captions</text></g>
+<g class="ff3"><rect x="600" y="150" width="260" height="170" rx="6" fill="#f1efe8"/><text x="620" y="226" font-family="IBM Plex Mono,monospace" font-size="30" fill="#101114">project.json</text><text x="620" y="276" font-family="IBM Plex Mono,monospace" font-size="28" fill="#101114">tweaks</text></g></svg></div>
+<i class="wipe" id="wipe" aria-hidden="true"></i>
+</div>
+<ol class="caps" id="caps"><li><b>1</b> You drop raw clips, an existing edit, or a script with images into the shared folder.</li><li><b>2</b> The razor takes out silences and filler words. Each join gets a 20 ms audio crossfade.</li><li><b>3</b> Noise comes down and the speech is brought to one steady level.</li><li><b>4</b> Whisper writes the words with their times, and they become two line captions.</li><li><b>5</b> You get an MP4, an SRT and a project file back in the folder.</li></ol></div></section>
+
+<section class="desk" id="tools"><div class="wrap"><h2>Three tools do the work, and they run on my side</h2>
+<p class="lead">Whisper writes the captions. FFmpeg makes the cuts and cleans the audio. Scripted motion graphics make the titles. They run on my computer, so you pay no subscription. If you would rather use Descript or Runway, tell me and I will use those instead.</p>
+<div class="mix" id="mix">
+<div class="ch" style="--lv:.78"><div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fd" aria-hidden="true"><u></u><b></b></div><h3>Whisper</h3><p>Captions. Listens to the speech and writes each word with its start and end time.</p></div>
+<div class="ch" style="--lv:.7"><div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fd" aria-hidden="true"><u></u><b></b></div><h3>FFmpeg</h3><p>Cuts and audio. Joins the pieces, takes out noise, evens out the volume and writes the H.264 MP4.</p></div>
+<div class="ch" style="--lv:.62"><div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fd" aria-hidden="true"><u></u><b></b></div><h3>Scripted titles</h3><p>Motion graphics. Titles and lower thirds come from a script, so every video gets the same look.</p></div>
+<div class="ch" style="--lv:.4"><div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fd" aria-hidden="true"><u></u><b></b></div><h3>Music</h3><p>A royalty-free track under the voice where it helps, quieter while someone talks.</p></div>
+<div class="ch alt" style="--lv:.22"><div class="vu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fd" aria-hidden="true"><u></u><b></b></div><h3>Descript or Runway</h3><p>Your call. I use them in place of the tools above if you prefer them.</p></div>
+</div></div></section>
+
+<section class="plan" id="plan"><div class="wrap"><h2>Three days, two milestones</h2>
+<div class="rl" id="rl"><svg viewBox="-30 0 960 190" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><path class="rail" d="M30 110H870" fill="none" stroke="#3a3d46" stroke-width="6"/><path class="draw" id="draw" d="M30 110H870" fill="none" stroke="#ffb000" stroke-width="6"/>
+<g class="tick"><path d="M30 96v28M310 96v28M590 96v28M870 96v28" stroke="#f1efe8" stroke-width="3"/></g>
+<g font-family="IBM Plex Mono,monospace" font-size="20" fill="#f1efe8" text-anchor="middle"><text x="30" y="160">Day 0</text><text x="310" y="160">Day 1</text><text x="590" y="160">Day 2</text><text x="870" y="160">Day 3</text></g>
+<g class="fg f1"><path d="M590 110V4" stroke="#ff4438" stroke-width="4"/><path d="M590 4h170v44h-170z" fill="#ff4438"/><text x="675" y="34" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="22" font-weight="500" fill="#101114">INR 400</text></g>
+<g class="fg f2"><path d="M870 110V52" stroke="#ff4438" stroke-width="4"/><path d="M700 52h170v44h-170z" fill="#ff4438"/><text x="785" y="82" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="22" font-weight="500" fill="#101114">INR 300</text></g></svg></div>
+<ol class="sheets" id="sheets">
+<li class="sheet pay"><span class="day">Day 2</span><h3>Pipeline set up and a sample cut from your own clip</h3><p>You send one clip. I send back the cut, the captions and the audio levels, so you can judge the work before the next step.</p><b>INR&nbsp;400</b></li>
+<li class="sheet pay"><span class="day">Day 3</span><h3>Shared folder live and the first full video delivered</h3><p>You drop footage in the folder. You get the final MP4 (H.264), the SRT captions and the project files for later tweaks.</p><b>INR&nbsp;300</b></li>
+<li class="sheet pay tot"><span class="day">Total</span><h3>The whole project, 3 days</h3><p>One custom caption style and 30 days of fixes are included.</p><b>INR&nbsp;700</b></li>
+<li class="sheet"><h3>How you check each video</h3><ul class="chk2"><li>Cuts land on silence, never mid word, with no abrupt jump in sound or picture.</li><li>Captions are timed to the words and use one style.</li><li>The picture keeps your original resolution or goes higher.</li><li>The turnaround is agreed first, and I meet it.</li></ul></li>
+<li class="sheet mine"><h3>Your part</h3><p>Footage, or a script with images, and a few lines on the look you want for the captions. Say how long your clips usually are.</p></li>
+</ol></div></section>
+
+<section class="worth" id="worth"><div class="wrap worth-in"><div><h2>Your budget is INR&nbsp;600 to 1,500. I ask INR&nbsp;700.</h2>
+<p>For that you get a pipeline that cuts, captions, cleans and exports, the files you need to tweak a video later, one custom caption style and 30 days of fixes. You release each milestone only after you have checked it, so the risk is mine. You see a sample cut from your own clip before you release the first INR&nbsp;400.</p></div>
+<div class="range" id="range" aria-hidden="true"><div class="track"><i class="fillr"></i></div><i class="cutl"></i><span class="e1">INR&nbsp;600</span><span class="e2">INR&nbsp;1,500</span><div class="pin" id="pin"><b>INR&nbsp;700</b><u></u></div></div></div></section>
+
+<section class="worry"><div class="wrap faq"><h2>Questions you may have</h2><div class="qa">
+<details><summary>Which AI tools do you use?</summary><p>Whisper for captions, FFmpeg for cuts and audio cleanup, and scripted motion graphics for titles. If you prefer Descript or Runway, I can use those instead.</p></details>
+<details><summary>Do I pay for those tools?</summary><p>No. Whisper and FFmpeg run on my side, so there is no subscription for you. If you choose Descript or Runway, we agree beforehand whose account it runs on.</p></details>
+<details><summary>Can you show comparable work?</summary><p>The sample above shows how the cutting works. The first milestone is a sample cut from your own clip, and you pay for it only after you have checked it. That tells you more than an old file would.</p></details>
+<details><summary>What can I put in the folder?</summary><p>Raw clips, an existing edit, or a script with images. For a script, I build the video from the text and images and add motion graphics and music.</p></details>
+<details><summary>How autonomous is it?</summary><p>Once the folder is live, a script on my side picks up each new file and runs the same steps. You drop, you wait, you get the files back. I look over the first outputs myself before you see them.</p></details>
+<details><summary>What if a cut or a caption is wrong?</summary><p>The project file holds the cut list and caption text, so I can fix one spot without redoing the video. Fixes in the 30 days after delivery are included.</p></details>
+</div></div></section>
+
+<section class="closing" id="end"><i class="rd" aria-hidden="true"></i><div class="wrap"><h2>What is your usual clip length, and where do the videos get posted?</h2><a class="reply" href="https://www.freelancer.com/projects/ai-video-editing/powered-video-editing/details">Reply on Freelancer</a></div></section>
+</main>
+<footer><div class="wrap"><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;AI-Powered Video Editing&rdquo;. A concept made for this post, not your footage or your system. The sample clip, its words, levels and times are invented, and the cutting is a simulation of the logic on that sample data. Nothing is uploaded anywhere.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../shared/base.js" defer></script>
+<script src="logic.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
