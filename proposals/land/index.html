@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1f3d31">
+<title>A plan for your land booking platform</title>
+<meta name="description" content="A concept and plan for a land booking website and apps, with a working plot map and visit booking.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<section class="open"><div class="wrap">
+<div class="head"><h1>Pick a plot and book the visit, right here</h1><p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own platform. Open a plot, book a slot, then switch to the owner side and watch the map and the phone change. Every plot, name and price here is invented.</p></div>
+<noscript><p class="nojs">The working preview needs JavaScript. The plan below does not.</p></noscript>
+<div class="desk needs-js">
+<div class="mapcol">
+<div class="bar">
+<fieldset class="areas"><legend>Area</legend><div id="areas" class="chips"></div></fieldset>
+<label class="rng"><span>Price</span> <output id="pout" for="price"></output><input id="price" type="range" min="1500000" max="5000000" step="100000" value="5000000"></label>
+</div>
+<div class="sheet" tabindex="0" role="group" aria-label="Site plan, scroll sideways on a small screen">
+<svg id="plan" viewBox="0 0 840 520" role="img" aria-label="Site plan of a plotted area with three localities. Plots are listed in the details panel too."></svg>
+</div>
+<ul class="key" aria-label="Colour key"><li><i class="k a"></i>Available</li><li><i class="k h"></i>Held</li><li><i class="k s"></i>Sold</li><li><i class="k e"></i>Free parcel</li></ul>
+<p id="count" class="cnt" role="status"></p>
+</div>
+<div class="card" id="detail" aria-live="polite" tabindex="-1"></div>
+<div class="phonebox"><p class="cap">The same flow as an app screen</p><div class="phone" aria-label="Phone mock-up of the customer app"><div class="notch"></div><div id="phone" class="screen"></div></div></div>
+</div>
+<section class="adm needs-js" aria-labelledby="admh">
+<h2 id="admh">Admin</h2>
+<p class="lede">The owner side. Anything done here shows on the map and the phone straight away. That is the live sync, and your own clicks change it too.</p>
+<div class="adm-g">
+<form id="addf" class="box"><h3>Add a plot</h3>
+<label>Area<select name="area" id="aarea"></select></label>
+<label>Size in sq ft<input name="sqft" type="number" inputmode="numeric" value="1400" min="100"></label>
+<label>Price in rupees<input name="price" type="number" inputmode="numeric" value="2100000" min="1"></label>
+<label>Facing<select name="facing" id="afacing"></select></label>
+<button class="go">Add to the map</button><p id="addmsg" class="msg" role="status"></p></form>
+<div class="box"><h3>Visit requests</h3><ul id="visits" class="visits"></ul><p id="visitmsg" class="msg" role="status"></p></div>
+<form id="sellf" class="box"><h3>Mark a plot sold</h3>
+<label>Plot<select name="plot" id="splot"></select></label>
+<button class="go">Mark sold</button><p id="sellmsg" class="msg" role="status"></p>
+<dl class="stats" aria-label="Analytics"><div><dt>Plot views</dt><dd id="sv">0</dd></div><div><dt>Bookings</dt><dd id="sb">0</dd></div><div><dt>Conversion</dt><dd id="sc">0%</dd></div></dl>
+<p class="note">Conversion is bookings divided by plot views. One sample request and its views are already counted.</p></form>
+</div>
+</section>
+</div></section>
+
+<section class="get"><div class="wrap">
+<div class="get-h"><h2>What you get</h2><p class="credl">I am an experienced developer, ex-Amazon engineer and Software Engineer at Rippling.</p></div>
+<dl class="book">
+<div><dt>Customer website</dt><dd>Search by area and price. Each plot shows size, location, photos, ownership paperwork, nearby facilities, a map and the land-use rules. Then the visitor picks a time to visit or reserve.</dd></div>
+<div><dt>Admin website</dt><dd>Add and edit listings, upload documents and images, set the availability calendar, confirm or reschedule visits and follow enquiries as they arrive.</dd></div>
+<div><dt>One backend, one account</dt><dd>The customer site and the admin site share one backend. One account works on the web and in the apps, with email and phone verification, role-based access and private document storage.</dd></div>
+<div><dt>Live sync</dt><dd>A listing the admin adds appears on the website and in both apps at once.</dd></div>
+<div><dt>Reminders and numbers</dt><dd>Reminders by email, SMS and push. A dashboard for views, bookings and conversion.</dd></div>
+<div><dt>Android and iPhone apps</dt><dd>Built from the same code as the web app and published to the stores. You hold the Google Play and Apple developer accounts. I do the build and the submission.</dd></div>
+<div class="you"><dt>Your part</dt><dd>Open the two developer accounts and test each stage before you release its payment.</dd></div>
+</dl>
+</div></section>
+
+<section class="mile" id="mile"><div class="wrap mile-g">
+<div class="mile-t"><h2>Total INR 22,000 in 20 days</h2>
+<ol class="ms">
+<li><span class="dy">Days 1 to 8</span><h3>Web booking path live</h3><p>Register, search by area, book a slot.</p><b>INR 7,000</b></li>
+<li><span class="dy">Days 9 to 15</span><h3>Admin, documents, reminders and live sync</h3><p>The owner side, private documents, and every reminder channel.</p><b>INR 9,000</b></li>
+<li><span class="dy">Days 16 to 20</span><h3>Android and iPhone apps built and submitted to the stores</h3><p>Store review is Google's and Apple's decision, so I plan one round of fixes.</p><b>INR 6,000</b></li>
+</ol></div>
+<figure class="survey"><svg id="survey" viewBox="-8 0 660 420" role="img" aria-label="A survey sheet that fills in: a boundary string with pegs, roads, coloured plots, then a phone at the side">
+<defs><pattern id="sh" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H8" stroke="#e8e0c8" stroke-width="2"/></pattern></defs>
+<rect x="0" y="0" width="520" height="420" fill="#e8e0c8" fill-opacity=".07" stroke="#e8e0c8" stroke-opacity=".35" stroke-dasharray="6 6"/>
+<g class="rd" fill="none" stroke="#e8e0c8" stroke-width="14" stroke-opacity=".28"><path pathLength="1" stroke-dasharray="1" d="M30 208L500 204"/><path pathLength="1" stroke-dasharray="1" d="M262 28L258 392"/></g>
+<g class="pl">
+<rect class="a" x="48" y="50" width="94" height="66"/><rect class="h" x="150" y="48" width="100" height="68"/><rect class="s" x="48" y="124" width="202" height="68"/>
+<rect class="a" x="276" y="48" width="100" height="68"/><rect class="a" x="384" y="46" width="100" height="70"/><rect class="s" x="276" y="124" width="208" height="66"/>
+<rect class="a" x="44" y="224" width="104" height="150"/><rect class="h" x="154" y="224" width="98" height="150"/><rect class="a" x="272" y="224" width="100" height="150"/><rect class="a" x="380" y="224" width="104" height="150"/>
+</g>
+<g class="dc" fill="none" stroke="#f1ead6" stroke-width="2.5"><path d="M62 64h30M62 74h22"/><path d="M164 62h30M164 72h22"/><path d="M290 62h30M290 72h22"/><path d="M398 60h30M398 70h22"/><path d="M58 236h30M58 246h22"/><path d="M334 236h30M334 246h22"/></g>
+<path class="str" pathLength="1" d="M34 38L492 24L508 214L486 392L28 380Z" fill="none" stroke="#e8e0c8" stroke-width="3" stroke-dasharray="1"/>
+<g class="pegs" fill="#d9573f" stroke="#f1ead6" stroke-width="2"><circle cx="34" cy="38" r="9"/><circle cx="492" cy="24" r="9"/><circle cx="508" cy="214" r="9"/><circle cx="486" cy="392" r="9"/><circle cx="28" cy="380" r="9"/><circle cx="262" cy="28" r="9"/><circle cx="258" cy="392" r="9"/><circle cx="30" cy="208" r="9"/></g>
+<g class="north" transform="translate(580 372)"><path d="M0 -28L10 6L0 0L-10 6Z" fill="#f1ead6"/><text x="0" y="28" text-anchor="middle" font-size="26" fill="#f1ead6" font-family="IBM Plex Mono,monospace">N</text></g>
+<g class="phn"><rect x="530" y="90" width="104" height="214" rx="16" fill="#12251d" stroke="#f1ead6" stroke-width="3"/><rect x="542" y="112" width="80" height="16" rx="3" fill="#6e9b7d"/><rect x="542" y="136" width="36" height="28" fill="#8fbf9f"/><rect x="582" y="136" width="40" height="28" fill="#e8c35a"/><text x="544" y="196" font-size="24" fill="#f1ead6" font-family="Familjen Grotesk,sans-serif" font-weight="700">L2</text><rect x="542" y="206" width="70" height="6" fill="#e8e0c8"/><rect x="542" y="220" width="52" height="6" fill="#e8e0c8"/><rect x="542" y="244" width="80" height="36" rx="8" fill="#d9573f"/><text x="582" y="270" text-anchor="middle" font-size="24" fill="#fff" font-family="Familjen Grotesk,sans-serif" font-weight="700">Book</text></g>
+</svg><figcaption>Boundary string and pegs first, then roads and plots, then the phone.</figcaption></figure>
+</div></section>
+
+<section class="worry"><div class="wrap"><h2>After launch</h2>
+<div class="faq">
+<details open><summary>What if a store rejects an app?</summary><p>Store review is Google's and Apple's decision. I plan one round of fixes for the reviewers' notes inside the 20 days.</p></details>
+<details><summary>What if something breaks after launch?</summary><p>30 days of fixes are included.</p></details>
+<details><summary>Who owns it?</summary><p>You do. The code, the backend and both store accounts are yours.</p></details>
+<details><summary>What is not in the price?</summary><p>Hosting, your domain, the fees Google and Apple charge for developer accounts, and the charges of the email and SMS services that send reminders.</p></details>
+</div></div></section>
+
+<section class="close"><div class="wrap"><h2>Should a reservation confirm instantly, or after admin approval?</h2><a class="reply" href="https://www.freelancer.com/projects/web-development/Land-Booking-Website-Mobile-Apps/details">Reply on Freelancer</a></div></section>
+</main>
+<footer><div class="wrap"><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;Land Booking Website &amp; Mobile Apps&rdquo;. A concept made for this post, not the client's platform. Every plot, name, price and document in the preview is invented.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../shared/base.js" defer></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>

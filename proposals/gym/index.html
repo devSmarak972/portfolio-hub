@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero Gym sample landing page</title>
+<meta name="description" content="Sample landing page for a gym, built for a Freelancer job post. All names, prices and people are invented.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="sample-bar">Sample page. Every name, price and person here is invented.</p>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Hero Gym, back to top">
+    <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M20 3 36 10v10c0 9-7 15-16 17C11 35 4 29 4 20V10z" fill="#ff4a1c"/><path d="M13 12v16M27 12v16M13 20h14" stroke="#0b0b0c" stroke-width="4.5" stroke-linecap="square" fill="none"/></svg>
+    <span>Hero Gym</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#classes">Classes</a><a href="#plans">Plans</a><a href="#trainers">Trainers</a><a href="#branches">Branches</a>
+  </nav>
+  <a class="btn btn-sm" href="#join" data-join>Join Now</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="copy"><h1>Train like<br>a <em>hero.</em></h1>
+    <p class="lead">Three branches, 40 classes a week and coaches who count your reps with you. Your first week is free.</p>
+    <div class="cta-row">
+      <a class="btn" href="#join" data-join>Join Now</a>
+      <a class="btn ghost" href="#plans">See plans from $29</a>
+    </div>
+    </div>
+    <svg class="bar" viewBox="420 0 760 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect x="420" y="104" width="760" height="14" fill="#6d6b66"/>
+    <rect x="420" y="108" width="760" height="3" fill="#a9a69f"/>
+    <g class="plates l">
+      <rect x="470" y="14" width="46" height="192" rx="8" fill="#ff4a1c"/>
+      <rect x="520" y="34" width="38" height="152" rx="7" fill="#f3f1ec"/>
+      <rect x="562" y="54" width="30" height="112" rx="6" fill="#33332f"/>
+      <rect x="440" y="90" width="26" height="42" fill="#6d6b66"/>
+    </g>
+    <g class="plates r">
+      <rect x="1084" y="14" width="46" height="192" rx="8" fill="#ff4a1c"/>
+      <rect x="1042" y="34" width="38" height="152" rx="7" fill="#f3f1ec"/>
+      <rect x="1004" y="54" width="30" height="112" rx="6" fill="#33332f"/>
+      <rect x="1134" y="90" width="26" height="42" fill="#6d6b66"/>
+    </g>
+  </svg>
+  </div>
+  
+</section>
+
+<section class="story band" id="story">
+  <div class="wrap two">
+    <div class="rv">
+      <h2>We opened in a garage with one rack and a kettle</h2>
+      <p>Hero Gym started in 2014 as a lock-up with a squat rack, a rower and a rule: nobody lifts alone. That rule is still on the wall at every branch.</p>
+      <p>Today we have 3 branches, 22 coaches and a front desk that learns your name in week one. Coaches write your first four weeks by hand, then adjust them with you.</p>
+    </div>
+    <ul class="facts rv" aria-label="Facts about Hero Gym, sample">
+      <li><b>2014</b><span>opened with one rack</span></li>
+      <li><b>3</b><span>branches in the city</span></li>
+      <li><b>22</b><span>coaches on the floor</span></li>
+      <li><b>40</b><span>classes every week</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="classes">
+  <div class="wrap">
+    <h2 class="rv">Six classes, same time every week</h2>
+    <p class="sub rv">Sample timetable for the Central branch. Hero and Legend include all of them. Starter includes 2 a week.</p>
+    <ol class="classes">
+      <li class="rv"><time>6:00 am</time><h3>Iron hour</h3><p>Squat, press, pull. A coach sets the weights for 12 people.</p><small>Mon, Wed, Fri, 60 min</small></li>
+      <li class="rv"><time>7:30 am</time><h3>Rope and burn</h3><p>Battle ropes, sleds and rowers in 40 second rounds.</p><small>Tue, Thu, 45 min</small></li>
+      <li class="rv"><time>12:15 pm</time><h3>Lunch lift</h3><p>Full body in 30 minutes. Showers are free.</p><small>Mon to Fri, 30 min</small></li>
+      <li class="rv"><time>5:30 pm</time><h3>Boxing basics</h3><p>Wraps, pads and footwork. Gloves are on the rack.</p><small>Mon, Wed, 60 min</small></li>
+      <li class="rv"><time>7:00 pm</time><h3>Hero circuit</h3><p>Eight stations, one bell. Scale each station to your level.</p><small>Tue, Thu, Sat, 50 min</small></li>
+      <li class="rv"><time>9:00 am</time><h3>Mobility reset</h3><p>Slow stretching and breathing to loosen the week.</p><small>Sat, Sun, 45 min</small></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="plans">
+  <div class="wrap">
+    <h2 class="rv">Pick a plan, cancel any month</h2>
+    <p class="sub rv">Sample prices in USD. Yearly saves about 17 percent.</p>
+    <div class="toggle" role="group" aria-label="Billing period" hidden>
+      <button type="button" aria-pressed="true" data-bill="m">Monthly</button>
+      <button type="button" aria-pressed="false" data-bill="y">Yearly</button>
+    </div>
+    <div class="plans">
+      <article class="plan rv" data-m="29" data-y="24" data-by="288">
+        <h3>Starter</h3>
+        <p class="price"><span class="amt">$29</span> <span class="per">per month</span></p>
+        <p class="billed">Billed monthly</p>
+        <ul><li>Gym floor, 6 am to 10 pm</li><li>2 classes a week</li><li>One branch</li></ul>
+        <a class="btn ghost" href="#join" data-join data-plan="Starter">Join Now</a>
+      </article>
+      <article class="plan hot rv" data-m="49" data-y="41" data-by="492">
+        <h3>Hero</h3>
+        <p class="price"><span class="amt">$49</span> <span class="per">per month</span></p>
+        <p class="billed">Billed monthly</p>
+        <ul><li>Gym floor, open 24 hours at Central</li><li>All 40 classes</li><li>All 3 branches</li><li>1 coach check-in a month</li></ul>
+        <a class="btn" href="#join" data-join data-plan="Hero">Join Now</a>
+      </article>
+      <article class="plan rv" data-m="79" data-y="66" data-by="792">
+        <h3>Legend</h3>
+        <p class="price"><span class="amt">$79</span> <span class="per">per month</span></p>
+        <p class="billed">Billed monthly</p>
+        <ul><li>Everything in Hero</li><li>4 one-to-one sessions a month</li><li>Written plan, reviewed weekly</li><li>Free guest pass each month</li></ul>
+        <a class="btn ghost" href="#join" data-join data-plan="Legend">Join Now</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="trainers">
+  <div class="wrap">
+    <h2 class="rv">Meet the coaches</h2>
+    <p class="sub rv">Four of 22, all invented for this sample. Drag, swipe, use the buttons or the arrow keys.</p>
+  </div>
+  <div class="car-wrap">
+    <ul class="car" tabindex="0" aria-label="Trainer carousel, sample trainers">
+      <li class="trainer"><svg viewBox="0 0 240 280" role="img" aria-label="Sample figure for Dana Okafor"><rect width="240" height="280" fill="#ff4a1c"/><circle cx="120" cy="82" r="34" fill="#0b0b0c"/><path d="M52 280v-60c0-34 28-56 68-56s68 22 68 56v60z" fill="#0b0b0c"/><path d="M36 150h168" stroke="#f3f1ec" stroke-width="12"/><rect x="22" y="132" width="16" height="36" fill="#f3f1ec"/><rect x="202" y="132" width="16" height="36" fill="#f3f1ec"/><text x="120" y="262" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="56" fill="#ff4a1c">DO</text></svg><h3>Dana Okafor</h3><p>Strength coach. Runs Iron hour. Sample profile.</p></li>
+      <li class="trainer"><svg viewBox="0 0 240 280" role="img" aria-label="Sample figure for Marco Reyes"><rect width="240" height="280" fill="#f3f1ec"/><circle cx="120" cy="82" r="34" fill="#0b0b0c"/><path d="M52 280v-60c0-34 28-56 68-56s68 22 68 56v60z" fill="#0b0b0c"/><circle cx="52" cy="176" r="22" fill="#ff4a1c"/><circle cx="188" cy="176" r="22" fill="#ff4a1c"/><text x="120" y="262" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="56" fill="#f3f1ec">MR</text></svg><h3>Marco Reyes</h3><p>Boxing coach. Runs Boxing basics. Sample profile.</p></li>
+      <li class="trainer"><svg viewBox="0 0 240 280" role="img" aria-label="Sample figure for Priya Nair"><rect width="240" height="280" fill="#33332f"/><circle cx="120" cy="90" r="28" fill="#ff4a1c"/><path d="M72 280v-70c0-30 20-46 48-46s48 16 48 46v70z" fill="#ff4a1c"/><path d="M40 196c30-22 130-22 160 0" stroke="#f3f1ec" stroke-width="10" fill="none"/><text x="120" y="262" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="56" fill="#0b0b0c">PN</text></svg><h3>Priya Nair</h3><p>Mobility coach. Runs Mobility reset. Sample profile.</p></li>
+      <li class="trainer"><svg viewBox="0 0 240 280" role="img" aria-label="Sample figure for Tom Larsen"><rect width="240" height="280" fill="#ff4a1c"/><rect x="88" y="52" width="64" height="64" rx="14" fill="#f3f1ec"/><path d="M30 280v-56c0-34 38-60 90-60s90 26 90 60v56z" fill="#f3f1ec"/><path d="M40 190 120 150 200 190" stroke="#0b0b0c" stroke-width="12" fill="none"/><text x="120" y="262" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="56" fill="#0b0b0c">TL</text></svg><h3>Tom Larsen</h3><p>Circuit coach. Runs Hero circuit. Sample profile.</p></li>
+<li class="trainer"><svg viewBox="0 0 240 280" role="img" aria-label="Sample figure for Lena Brandt"><rect width="240" height="280" fill="#f3f1ec"/><circle cx="120" cy="82" r="30" fill="#ff4a1c"/><path d="M40 280v-60c0-34 34-56 80-56s80 22 80 56v60z" fill="#ff4a1c"/><path d="M70 196h100" stroke="#0b0b0c" stroke-width="10"/><text x="120" y="262" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="56" fill="#f3f1ec">LB</text></svg><h3>Lena Brandt</h3><p>Rowing coach. Runs Rope and burn. Sample profile.</p></li>
+    </ul>
+    <div class="car-btns" hidden>
+      <button type="button" data-dir="-1" aria-label="Previous trainer">&larr;</button>
+      <button type="button" data-dir="1" aria-label="Next trainer">&rarr;</button>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="branches">
+  <div class="wrap">
+    <h2 class="rv">Three branches, one membership</h2>
+    <p class="sub rv">Invented addresses and hours for this sample.</p>
+    <div class="branches">
+      <article class="rv"><h3>Central</h3><p>14 Forge Street</p><dl><dt>Mon to Fri</dt><dd>Open 24 hours</dd><dt>Sat and Sun</dt><dd>7:00 am to 9:00 pm</dd></dl></article>
+      <article class="rv"><h3>Riverside</h3><p>3 Dock Road</p><dl><dt>Mon to Fri</dt><dd>6:00 am to 10:00 pm</dd><dt>Sat and Sun</dt><dd>8:00 am to 6:00 pm</dd></dl></article>
+      <article class="rv"><h3>Northgate</h3><p>88 Mill Lane</p><dl><dt>Mon to Fri</dt><dd>5:30 am to 9:30 pm</dd><dt>Sat and Sun</dt><dd>8:00 am to 4:00 pm</dd></dl></article>
+    </div>
+  </div>
+</section>
+
+<dialog id="join" aria-labelledby="join-h">
+  <form method="dialog" novalidate>
+    <h2 id="join-h">Join Hero Gym</h2>
+    <p class="note">This is a sample form. It saves nothing and sends nothing.</p>
+    <label for="f-name">Full name</label>
+    <input id="f-name" name="name" autocomplete="name" required>
+    <p class="err" id="e-name" role="alert"></p>
+    <label for="f-phone">Phone number</label>
+    <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+    <p class="err" id="e-phone" role="alert"></p>
+    <label for="f-plan">Plan</label>
+    <select id="f-plan" name="plan"><option>Starter</option><option selected>Hero</option><option>Legend</option></select>
+    <div class="cta-row"><button class="btn" type="submit">Send my details</button><button class="btn ghost" type="button" data-close>Close</button></div>
+    <p class="ok" id="ok" role="status"></p>
+  </form>
+</dialog>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About this sample</h2>
+    <p>I made this page for your post. All names, prices and people are invented. The real page will use your logo, copy and photos.</p>
+    <p>I am an experienced developer, ex-Amazon engineer and Software Engineer at Rippling.</p>
+    <p class="terms">USD 25, 3 days once your logo, copy, photos, prices and branch list arrive. Fixes for 14 days after.</p>
+    <a class="btn" href="https://www.freelancer.com/projects/web-design/Bold-Hero-Gym-Landing-Page/details" target="_blank" rel="noopener">Reply on Freelancer</a>
+    <p class="q">Where should Join Now lead: a form on the page or a payment link?</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot"><span>Hero Gym, sample page with invented content.</span><a href="#top">Back to top</a></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
