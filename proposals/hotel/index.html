@@ -4,97 +4,155 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0f2e2a">
+<meta name="theme-color" content="#0b1020">
 <title>A plan for your hotel booking site</title>
 <meta name="description" content="A concept and plan for a hotel booking website with a working booking flow in test mode.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..800&family=Public+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>
+document.documentElement.classList.add('js');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('motion');
+  setTimeout(function () { if (!window.siteReady) document.documentElement.classList.remove('motion'); }, 6000);
+}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="veil" id="veil" aria-hidden="true"></div>
+<div class="halo" id="halo" aria-hidden="true"></div>
+
+<header class="hud">
+  <a class="plate" href="#open" aria-label="Neem Court, back to the gate"><svg viewBox="0 0 28 34" width="22" height="26" aria-hidden="true"><path d="M2 32V14a12 12 0 0 1 24 0v18z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 30c-5-4-6-9-2-14 1 3 3 4 4 3-1-3 0-6 2-8 3 5 3 13-4 19z" fill="currentColor"/></svg><span>Neem Court</span><em>concept, invented hotel</em></a>
+  <nav class="rail" aria-label="Scenes">
+    <a href="#open" data-k="0"><i></i><span>Gate</span></a><a href="#room" data-k="1"><i></i><span>Room</span></a><a href="#table" data-k="2"><i></i><span>Table</span></a><a href="#car" data-k="3"><i></i><span>Car</span></a><a href="#hall" data-k="4"><i></i><span>Hall</span></a><a href="#desk" data-k="5"><i></i><span>Desk</span></a><a href="#plan" data-k="6"><i></i><span>Plan</span></a>
+  </nav>
+</header>
+<p class="where" id="where" aria-hidden="true"><b id="where-a">The gate</b><span id="where-b">Dusk</span></p>
+
+<aside class="bar needs-js" id="bar" aria-label="Your stay total">
+  <button type="button" id="bar-btn" aria-expanded="false" aria-controls="bar-more"><span class="bt"><small id="bar-nights">Pick your nights</small><b id="bar-total">INR 0</b></span><span class="bc" aria-hidden="true"></span></button>
+  <div id="bar-more"><ul id="bar-lines"></ul><a href="#desk">Go to the desk to pay</a></div>
+</aside>
+
 <main id="main">
 
-<section class="open" id="open">
-<div class="wrap open-g">
-<div class="head"><h1>Pick your nights, add your meals, pay in test mode</h1><p class="who">I am Smarak Kanjilal. This is a concept made for your project post, not your own site. Try the booking below. Neem Court, its rooms and its prices are invented.</p></div>
-<noscript><p class="nojs">The booking preview needs JavaScript. The plan below does not.</p></noscript>
-<div class="booth needs-js" id="booth"><ol class="steps" id="steps" aria-label="Booking steps"><li>Stay</li><li>Extras</li><li>Pay</li><li>Done</li></ol><div id="stage" tabindex="-1"></div></div>
-<div class="side"><div class="stick"><form class="owner needs-js" id="owner"><h2>Your side</h2><p class="lead">You run the hotel. Block a date or change a rate and the guest side above updates.</p>
-<label>Room<select name="room" id="oroom"></select></label>
-<label>Date to block<input type="date" name="date" id="odate" required></label>
-<button type="submit" value="block">Block or open this date</button>
-<label>Nightly rate in INR<input type="number" name="rate" id="orate" min="500" max="50000" step="1" required></label>
-<button type="button" id="orateb">Set rate</button>
-<p class="said" id="said" role="status"></p></form>
-<svg class="fac" viewBox="0 0 560 300" role="img" aria-label="Drawing of the invented Neem Court hotel front, with a lit window for each booked room"><path d="M0 270 H560" stroke="#18463f" stroke-width="4"/><circle cx="508" cy="190" r="46" fill="#18463f"/><circle cx="478" cy="214" r="34" fill="#1f5a51"/><path d="M508 236 V270" stroke="#18463f" stroke-width="8"/><rect x="80" y="76" width="400" height="194" fill="#f4ecd9"/><rect x="70" y="62" width="420" height="18" fill="#c9973b"/><rect x="180" y="22" width="200" height="44" rx="6" fill="#8c2f2a"/><text x="280" y="54" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="28" font-weight="700" fill="#f4ecd9">Neem Court</text><g fill="#18463f"><path d="M104 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M174 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M244 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M314 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M384 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M104 220 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M174 220 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M314 220 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M384 220 v-34 a16 16 0 0 1 32 0 v34z"/></g><g fill="#e6c274" class="lit"><path d="M174 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M314 150 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M104 220 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M384 220 v-34 a16 16 0 0 1 32 0 v34z"/><path d="M416 150 h-32 v-34 a16 16 0 0 1 32 0z"/></g><path d="M250 270 v-44 a30 30 0 0 1 60 0 v44z" fill="#8c2f2a"/><circle cx="302" cy="250" r="3" fill="#e6c274"/></svg>
-</div></div>
-</div></section>
+<section class="scn hero" id="open" data-i="0">
+  <div class="still" data-still="0" aria-hidden="true"></div>
+  <div class="stick">
+    <div class="hero-copy">
+      <p class="tag">A concept for your project post</p>
+      <h1>Walk into Neem Court and book the whole stay on the way</h1>
+      <p class="who">I am Smarak Kanjilal. This page is a concept made for your post, not your own site. Neem Court is an invented hotel and every price here is invented. Scroll to walk in. Each stop is a real booking step that works in test mode.</p>
+      <div class="cta"><a class="key" href="#room"><i aria-hidden="true"></i>Walk in</a><a class="plain" href="#plan">Skip to the plan and price</a></div>
+      <noscript><p class="nojs">The booking steps need JavaScript. The plan and price further down do not.</p></noscript>
+    </div>
+    <div class="slots" aria-hidden="true"><p class="slot at">The gate, lanterns lit</p><p class="slot">The fountain and the neem tree</p><p class="slot">The front door, open</p></div>
+  </div>
+</section>
 
-<section class="cred"><div class="wrap"><p>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, and I studied Computer Science at IIT Kharagpur.</p></div></section>
+<section class="scn right" id="room" data-i="1">
+  <div class="still" data-still="1" aria-hidden="true"></div>
+  <div class="win"><p class="wt">The room</p></div>
+  <div class="stick"><article class="panel">
+    <header><p class="step">Step 1 of 5</p><h2>Pick your room and your nights</h2><p class="lead">Full nights are crossed out and cannot be picked. Scroll and the day in this room turns from dawn to night.</p></header>
+    <div id="ui-stay" class="needs-js"></div>
+    <a class="key next needs-js" href="#table"><i aria-hidden="true"></i>Next, the table</a>
+  </article></div>
+</section>
 
-<section class="get" id="get"><div class="wrap"><h2>What you get</h2>
-<ul class="keys">
-<li><h3>Search by dates, guests and room type</h3><p>Guests see live availability. A full night cannot be picked.</p></li>
-<li><h3>Add-ons on the same booking</h3><p>Meals, airport pickup and event space sit on one reservation with one total.</p></li>
-<li><h3>Razorpay for cards and UPI</h3><p>I test it in Razorpay test mode first. You need a Razorpay account and I guide you through it.</p></li>
-<li><h3>Confirmation email</h3><p>The guest gets the booking reference and the full breakdown.</p></li>
-<li><h3>A simple admin</h3><p>Block dates, change prices and see bookings. In this version your staff manage rooms here. A channel manager sync can come later.</p></li>
-<li><h3>Mobile first and fast</h3><p>Most guests will book on a phone, so I build for that screen first.</p></li>
-<li class="mine"><h3>Your part</h3><p>Send room types, rates and photos. It takes about one hour.</p></li>
-</ul></div></section>
+<section class="scn left" id="table" data-i="2">
+  <div class="still" data-still="2" aria-hidden="true"></div>
+  <div class="win"><p class="wt">The table</p></div>
+  <div class="stick"><article class="panel">
+    <header><p class="step">Step 2 of 5</p><h2>Lay the table for every guest</h2><p class="lead">Meals are priced per guest a night. The table sets a place for each guest in the booking.</p></header>
+    <div id="ui-meals" class="needs-js"></div>
+    <a class="key next needs-js" href="#car"><i aria-hidden="true"></i>Next, the car</a>
+  </article></div>
+</section>
 
-<section class="ex" id="ex"><div class="wrap"><h2>The same booking, all three steps</h2><p class="lead">A filled-in example of the live widget above, so you can see every step at once. Nothing on this part is live.</p>
-<div class="ex-g">
-<div class="card"><h3>Stay</h3><dl><dt>Room type</dt><dd>Courtyard double, INR 3,600 a night</dd><dt>Dates</dt><dd>In Thursday, out Sunday, 3 nights</dd><dt>Guests</dt><dd>2 guests, up to 3 allowed</dd><dt>Availability</dt><dd>Full nights are crossed out and cannot be picked</dd></dl></div>
-<div class="card"><h3>Extras</h3><ul class="chk"><li><input type="checkbox" checked disabled aria-label="chosen"><b>Breakfast</b><span>INR 350 per guest a night</span></li><li><input type="checkbox" disabled aria-label="not chosen"><b>Dinner</b><span>INR 600 per guest a night</span></li><li><input type="checkbox" checked disabled aria-label="chosen"><b>Airport pickup</b><span>INR 1,200 once</span></li><li><input type="checkbox" checked disabled aria-label="chosen"><b>Event space</b><span>2 hours, INR 1,500 an hour</span></li></ul></div>
-<div class="card"><h3>Pay in full</h3><p class="testflag">Test mode. Nothing is charged and nothing is sent.</p><dl><dt>Card number</dt><dd>4242 4242 4242 4242</dd><dt>Expiry and code</dt><dd>12/30 and 123</dd><dt>Or UPI</dt><dd>name@bank</dd></dl><p class="paybtn">Pay INR 19,152 in test mode</p></div>
-</div></div></section>
+<section class="scn right" id="car" data-i="3">
+  <div class="still" data-still="3" aria-hidden="true"></div>
+  <div class="win"><p class="wt">The car</p></div>
+  <div class="stick"><article class="panel">
+    <header><p class="step">Step 3 of 5</p><h2>Send a car to arrivals</h2><p class="lead">One pickup for the whole booking. It sits on the same reservation as the room.</p></header>
+    <div id="ui-pickup" class="needs-js"></div>
+    <a class="key next needs-js" href="#hall"><i aria-hidden="true"></i>Next, the hall</a>
+  </article></div>
+</section>
 
-<section class="stay" id="stay"><div class="wrap"><div class="stay-head"><h2>One stay, one folio</h2><p class="lead">Scroll to fill the nights. The folio totals the room, meals, pickup, event space and tax, the way your guest sees it before paying. Sample tax, check current rules.</p></div>
-<div class="stay-g">
-<div class="nights" aria-label="Three nights of a sample stay"><div class="strip" id="strip"><div class="n"><span>Thu</span><i class="fill"></i></div><div class="n"><span>Fri</span><i class="fill"></i></div><div class="n"><span>Sat</span><i class="fill"></i></div><div class="n out"><span>Sun</span><b>out</b></div></div>
-<p class="cap">Courtyard double, two guests, in on Thursday and out on Sunday.</p></div>
-<div class="folio" aria-label="Sample folio"><h3>Folio, sample stay</h3>
-<table><tbody>
-<tr class="r"><td>Courtyard double, 3 nights</td><td><span class="amt" data-v="10800">INR 10,800</span></td></tr>
-<tr class="r"><td>Breakfast, 2 guests, 3 nights</td><td><span class="amt" data-v="2100">INR 2,100</span></td></tr>
-<tr class="r"><td>Airport pickup</td><td><span class="amt" data-v="1200">INR 1,200</span></td></tr>
-<tr class="r"><td>Event space, 2 hours</td><td><span class="amt" data-v="3000">INR 3,000</span></td></tr>
-<tr class="r"><td>Sample tax</td><td><span class="amt" data-v="2052">INR 2,052</span></td></tr>
-<tr class="tot"><td>Total, paid in full</td><td><span class="amt" data-v="19152">INR 19,152</span></td></tr>
-</tbody></table></div>
-</div></div></section>
+<section class="scn left" id="hall" data-i="4">
+  <div class="still" data-still="4" aria-hidden="true"></div>
+  <div class="win"><p class="wt">The hall</p></div>
+  <div class="stick"><article class="panel">
+    <header><p class="step">Step 4 of 5</p><h2>Book the hall for an event</h2><p class="lead">A wedding lunch, a family function, a small meeting. Event space is priced by the hour on the day of check-in.</p></header>
+    <div id="ui-event" class="needs-js"></div>
+    <a class="key next needs-js" href="#desk"><i aria-hidden="true"></i>Next, the desk</a>
+  </article></div>
+</section>
 
-<section class="pay" id="pay"><div class="wrap"><h2>Milestones</h2><p class="lead">Total INR 9,800 in 8 days. You release each one after you have tried it.</p>
-<div class="rail" aria-hidden="true"><i></i></div>
-<ol class="ms">
-<li><span class="when">Days 1 to 3</span><h3>Search and booking flow on a live link</h3><b>INR 3,500</b></li>
-<li><span class="when">Days 4 to 6</span><h3>Payments and add-ons working in test mode</h3><b>INR 4,300</b></li>
-<li><span class="when">Days 7 to 8</span><h3>Admin and launch</h3><b>INR 2,000</b></li>
-</ol></div></section>
+<section class="scn right" id="desk" data-i="5">
+  <div class="still" data-still="5" aria-hidden="true"></div>
+  <div class="win"><p class="wt">The desk</p></div>
+  <div class="stick"><article class="panel wide">
+    <header><p class="step">Step 5 of 5</p><h2>Check the folio and pay in full</h2><p class="lead">Room, meals, pickup, event space and tax on one folio. One payment. Sample tax, check current rules.</p></header>
+    <div id="ui-pay" class="needs-js"></div>
+  </article></div>
+  <div class="stick own"><form class="panel owner needs-js" id="owner"><header><p class="step">Behind the desk</p><h2>Your side</h2><p class="lead">You run the hotel. Block a date or change a rate and the guest side updates.</p></header>
+    <label>Room<select name="room" id="oroom"></select></label>
+    <label>Date to block<input type="date" name="date" id="odate" required></label>
+    <button class="go" type="submit" value="block">Block or open this date</button>
+    <label>Nightly rate in INR<input type="number" name="rate" id="orate" min="500" max="50000" step="1" required></label>
+    <button class="go ghost" type="button" id="orateb">Set rate</button>
+    <p class="said" id="said" role="status"></p></form></div>
+</section>
 
-<section class="worry" id="worry"><div class="wrap"><h2>After launch</h2>
-<div class="qa">
-<details open><summary>What if something breaks?</summary><p>30 days of fixes are included.</p></details>
-<details><summary>Do I need a Razorpay account?</summary><p>Yes. It is your account, so the money goes straight to you. I guide you through setting it up and I test everything in test mode before any real payment.</p></details>
-<details><summary>Can guests pay the full amount online?</summary><p>Yes. The guest pays the whole total for the room and extras in one payment.</p></details>
-<details><summary>What if I use a channel manager?</summary><p>This version has no sync. Your staff manage rooms in the admin. A channel manager sync can come later.</p></details>
-<details><summary>What do you need from me?</summary><p>Room types, rates and photos. It takes about one hour.</p></details>
-</div></div></section>
+<section class="scn finale" id="plan" data-i="6">
+  <div class="still" data-still="6" aria-hidden="true"></div>
+  <div class="sheet cred"><svg viewBox="0 0 120 150" aria-hidden="true"><path d="M8 148V60a52 52 0 0 1 104 0v88z" fill="none" stroke="#f4a62a" stroke-width="3"/><path d="M60 140c-18-14-22-34-6-52 4 10 11 14 15 11-4-12 0-24 8-30 12 18 10 54-17 71z" fill="#f4a62a"/></svg>
+    <p>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, and I studied Computer Science at IIT Kharagpur.</p></div>
 
-<section class="final" id="ask"><div class="wrap final-in"><h2>Should a room, meals and pickup be one reservation with a single payment?</h2><a class="reply" href="https://www.freelancer.com/projects/web-development/Hotel-Booking-Website-Development-40844012/details">Reply on Freelancer</a></div></section>
+  <div class="sheet get"><h2>What you get</h2>
+    <ul class="fobs">
+      <li><span class="fob"><i>101</i></span><h3>Search that fits the stay</h3><p>Guests search by check-in, check-out, guests and room type, with live availability and the total. A full night cannot be picked.</p></li>
+      <li><span class="fob"><i>102</i></span><h3>Add-ons on the same booking</h3><p>Meals, airport pickup and event space sit on one reservation with one total.</p></li>
+      <li><span class="fob"><i>103</i></span><h3>Razorpay cards and UPI</h3><p>I test it in Razorpay test mode first. You need a Razorpay account and I guide you through it.</p></li>
+      <li><span class="fob"><i>104</i></span><h3>Confirmation email</h3><p>The guest gets the booking reference and the full breakdown.</p></li>
+      <li><span class="fob"><i>105</i></span><h3>A simple admin</h3><p>Block dates, change prices and see bookings. In this version your staff manage rooms here. A channel manager sync can come later.</p></li>
+      <li><span class="fob"><i>106</i></span><h3>Mobile first</h3><p>Most guests will book on a phone, so I build for that screen first.</p></li>
+      <li class="mine"><span class="fob"><i>You</i></span><h3>Your part</h3><p>Send room types, rates and photos. It takes about one hour.</p></li>
+    </ul></div>
+
+  <div class="sheet ms"><h2>Price and milestones</h2><p class="total"><b>INR 7,800</b> in 8 days. You release each milestone after you have tried it.</p>
+    <svg class="trail" viewBox="0 0 900 40" aria-hidden="true" preserveAspectRatio="none"><path id="trail" d="M0 20 C 150 0, 250 40, 450 20 S 750 0, 900 20" pathLength="1" fill="none" stroke="#1b2750" stroke-width="3" stroke-dasharray="1" stroke-dashoffset="0"/></svg>
+    <ol class="slips">
+      <li><span class="when">Days 1 to 3</span><h3>Search and booking on a live link</h3><b>INR 2,800</b></li>
+      <li><span class="when">Days 4 to 6</span><h3>Payments with Razorpay cards and UPI in test mode, plus meals, pickup and event space</h3><b>INR 3,400</b></li>
+      <li><span class="when">Days 7 to 8</span><h3>Admin and launch</h3><b>INR 1,600</b></li>
+    </ol></div>
+
+  <div class="sheet after"><h2>After launch</h2>
+    <p class="fix"><b>30 days</b> of fixes are included.</p>
+    <div class="qa">
+      <details><summary>Do I need a Razorpay account?</summary><p>Yes. It is your account, so the money goes straight to you. I guide you through setting it up and I test everything in test mode before any real payment.</p></details>
+      <details><summary>Can guests pay the full amount online?</summary><p>Yes. The guest pays the whole total for the room and extras in one payment.</p></details>
+      <details><summary>What if I use a channel manager?</summary><p>This version has no sync. Your staff manage rooms in the admin. A channel manager sync can come later.</p></details>
+    </div></div>
+
+  <div class="sheet ask" id="ask"><div class="hanger"><h2>Should a room, meals and pickup be one reservation with a single payment?</h2><a class="key big" href="https://www.freelancer.com/projects/web-development/Hotel-Booking-Website-Development-40844012/details"><i aria-hidden="true"></i>Reply on Freelancer</a></div></div>
+  <footer><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;Hotel Booking Website Development&rdquo;. A concept made for this post, not the client's site. The hotel, rooms, rates and tax in the preview are invented, and test mode payment sends nothing.</p></footer>
+</section>
 </main>
-<footer><div class="wrap"><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;Hotel Booking Website Development&rdquo;. A concept made for this post, not the client's site. The hotel, rooms, rates and tax in the preview are invented, and test mode payment sends nothing.</p></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="../shared/base.js" defer></script>
 <script src="hotel.js" defer></script>
 <script src="app.js" defer></script>
+<script src="motion.js" type="module"></script>
 </body>
 </html>
