@@ -1,0 +1,61 @@
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px;overflow-x:clip;background:var(--bg)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;color:var(--ink);font:400 17px/1.6 var(--font);overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{line-height:1.04;margin:0;text-wrap:balance}
+p{margin:0 0 1em;max-width:62ch}
+p:last-child{margin-bottom:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+svg,canvas{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:12px;z-index:20}
+.skip:focus{left:8px;top:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.who{font-size:18px;font-weight:500;line-height:1.45;max-width:52ch}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top}
+td:last-child,th:last-child:not(:first-child){text-align:right;white-space:nowrap}
+summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:600}
+details p{max-width:60ch}
+[hidden]{display:none!important}
+html:not(.js) .needs-js{display:none!important}
+.nojs{padding:12px 16px;background:#fff;color:#000;border:2px solid #000}
+.foot{font-size:16px;line-height:1.5;padding:28px 0;max-width:80ch}
+/* The 3D scene is one fixed canvas. Sections marked .win are windows onto it, every other section covers it. */
+.world{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;max-width:none;z-index:0;opacity:0;transition:opacity .8s;pointer-events:none}
+.live .world{opacity:1}
+main,footer{position:relative;z-index:1}
+:where(main section:not(.win),footer){background-color:var(--bg)}
+.win{position:relative;isolation:isolate}
+.live .win{background:none!important}
+html:not(.live) .ask{min-height:0!important}
+html:not(.live) .ba .hole{height:0!important;min-height:0!important}
+@media(max-width:960px){html:not(.live) .get .hole{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* sticky scene, scrolling list */
+.follow .hole{position:sticky;top:5vh;height:90vh}
+.motion.live .follow li{margin-bottom:24vh!important}
+.motion.live .follow li:last-child{margin-bottom:14vh!important}
+.motion.live .follow .part{margin-bottom:22vh!important}
+.deco{position:absolute;pointer-events:none;z-index:-1}
+section{position:relative}
+main section:has(>.deco),section.hasdeco{isolation:isolate;overflow:clip}
+@media(max-width:759px){.motion .saw,.motion .rows,.motion .train,.motion .card,.motion .tray{min-height:0!important}}
+/* phones: the scene first, then the list, nothing slides over the model */
+@media(max-width:960px){.follow .hole{position:static;height:46vh;height:46svh}.motion.live .follow li,.motion.live .follow li:last-child,.motion.live .follow .part{margin-bottom:8px!important}}
+
+/* lists beside a moving model keep closer together, so no screen rests empty */
+@media(min-width:961px){.motion.live .follow li{margin-bottom:13vh!important}.motion.live .follow li:last-child,.motion.live .follow .part{margin-bottom:8vh!important}.motion.live .get h2{margin-bottom:9vh!important}
+.ask{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr!important;min-height:88vh!important;min-height:88svh!important;align-items:center;padding:0 max(20px,calc(50vw - 620px))}
+.ask .wrap{width:auto;margin:0}.ask .ask-in{grid-column:1;grid-row:1}.ask .hole{grid-column:2;grid-row:1;align-self:stretch}}
+@media(max-width:960px){.ask{min-height:0!important}.ask .hole{height:44vh;height:44svh}}
+
+footer .foot{font-size:17px;color:#fff;opacity:1}
+.plan{font-size:17px;margin:10px 0 0}
+.day{display:block;font-size:16px;font-weight:700;letter-spacing:.01em;margin-bottom:4px}
