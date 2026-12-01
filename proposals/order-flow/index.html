@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#10131c">
+<title>A plan for your WhatsApp order flow</title>
+<meta name="description" content="A concept for an AI order flow that reads WhatsApp group orders, sends a preview, quotes, tracks status and syncs to accounting, with a working sample you can click.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+
+<section class="open"><div class="wrap">
+<div class="open-t">
+<h1><span class="ln"><span>A WhatsApp order goes in.</span></span> <span class="ln"><span>A preview, a quote and</span></span> <span class="ln"><span>a dispatch note come out.</span></span></h1>
+<p class="who">This page is a working concept of the order flow in your post. It was made for your post and it is not your system. Your post lists seven steps, and the next screen runs all seven on sample orders.</p>
+<p class="cta"><a class="btn" href="#desk">Send a sample order</a> <a class="btn ghost" href="#plan">Read the plan and price</a></p>
+</div>
+<div class="belt-art" id="art" aria-hidden="true"><svg viewBox="0 60 560 290" width="560" height="290">
+<g class="ly l1"><g class="reg" transform="translate(330 150)"><circle r="96" fill="none" stroke="#e0287a" stroke-width="3"/><circle r="58" fill="none" stroke="#00a6d6" stroke-width="3"/><circle r="20" fill="#ffd400"/><path d="M-120 0H120M0-120V120" stroke="#f4f1e8" stroke-width="3"/></g>
+<g class="dots"><circle cx="60" cy="70" r="9" fill="#00a6d6"/><circle cx="92" cy="54" r="6" fill="#e0287a"/><circle cx="46" cy="106" r="5" fill="#ffd400"/><circle cx="500" cy="280" r="10" fill="#e0287a"/><circle cx="470" cy="310" r="6" fill="#00a6d6"/></g></g>
+<g class="ly l2"><rect x="10" y="276" width="540" height="46" rx="23" fill="#1d2230" stroke="#f4f1e8" stroke-width="3"/>
+<path class="dash" d="M34 299H526" stroke="#ffd400" stroke-width="4" stroke-dasharray="16 14" fill="none"/>
+<g class="roll"><circle cx="30" cy="299" r="12" fill="#f4f1e8"/><circle cx="530" cy="299" r="12" fill="#f4f1e8"/></g></g>
+<g class="ly l3">
+<g class="rider" data-d="0" transform="translate(10 212)"><g class="tg"><path d="M0 0h84l14 14v50a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#f4f1e8" stroke="#10131c" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#10131c"/><path d="M16 38h58M16 52h38" stroke="#10131c" stroke-width="5" stroke-linecap="round"/><rect x="62" y="48" width="20" height="14" fill="#e0287a"/></g></g>
+<g class="rider" data-d="1" transform="translate(150 212)"><g class="tg"><path d="M0 0h84l14 14v50a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#00a6d6" stroke="#10131c" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#10131c"/><path d="M16 38h58M16 52h44" stroke="#10131c" stroke-width="5" stroke-linecap="round"/></g></g>
+<g class="rider" data-d="2" transform="translate(290 212)"><g class="tg"><path d="M0 0h84l14 14v50a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#ffd400" stroke="#10131c" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#10131c"/><path d="M16 38h58M16 52h30" stroke="#10131c" stroke-width="5" stroke-linecap="round"/></g></g>
+<g class="rider" data-d="3" transform="translate(430 212)"><g class="tg"><path d="M0 0h84l14 14v50a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#e0287a" stroke="#10131c" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#10131c"/><path d="M16 38h58M16 52h50" stroke="#10131c" stroke-width="5" stroke-linecap="round"/></g></g>
+</g></svg></div>
+</div></section>
+
+<section class="cred"><div class="wrap"><p><b>I am an experienced developer: ex-Amazon engineer, Software Engineer at Rippling, IIT Kharagpur Computer Science.</b></p></div></section>
+
+<section class="desk-s" id="desk"><div class="wrap"><h2>Press a sample order and watch it run</h2>
+<p class="lead">Start with the clean order. Then send the one with no size, because that is where most order systems fall over. Everything here is sample data. The reading is plain rules and no AI is called, so you can see exactly what was found and what was missing.</p>
+<noscript><p class="nojs">The working sample needs JavaScript. The plan below does not.</p></noscript>
+<div class="desk needs-js">
+<div class="left">
+<div class="phone"><div class="ph-top"><span class="av" aria-hidden="true"></span><div><b>Nashik print orders</b><small>Sample group, sample data</small></div></div>
+<div class="chat" id="chat" role="log" aria-live="polite" aria-label="Sample group chat" tabindex="0"></div>
+<form class="send" id="send"><label class="vh" for="msg">Type a message to the group</label><input id="msg" autocomplete="off" maxlength="200" placeholder="Type a message to the group"><button>Send</button></form></div>
+<div class="keys" role="group" aria-label="Send a sample message"><h3>Send as a customer</h3>
+<button data-k="clean">Send a clean order</button><button data-k="nosize">Send an order with no size</button><button data-k="complex">Send a complex design order</button><button data-k="change">Ask for a text and size change</button><button data-k="layout">Ask for a new layout</button></div>
+</div>
+<div class="right">
+<section class="slip next" aria-label="Next step"><h3>What happens next</h3><p id="nx-t">Send an order from the left to begin.</p><div class="nx" id="nx"></div></section>
+<section class="slip read" aria-label="What was read"><h3>What was read from the message</h3><dl id="read"></dl></section>
+<section class="slip proof" aria-label="Preview"><h3>Preview sent back</h3>
+<svg id="proof" viewBox="0 0 360 250" role="img" aria-label="Drawn preview of the order, sample"><rect width="360" height="250" fill="#1d2230"/><path d="M0 0h360M0 20h360" stroke="none"/>
+<g id="pg"><rect id="pr" x="30" y="30" width="300" height="150" rx="6" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="3"/>
+<svg id="pimg" x="30" y="30" width="300" height="90" viewBox="0 0 100 40" preserveAspectRatio="xMidYMid slice"><rect width="100" height="40" fill="#bfe3f2"/><circle cx="78" cy="12" r="6" fill="#ffd400"/><path d="M0 40l22-22 14 14 16-20 30 28z" fill="#2c6a86"/><path d="M0 40l30-12 22 12z" fill="#1d4a5e"/></svg>
+<text id="pt" x="180" y="152" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="24" fill="#10131c">Your text here</text>
+<g id="pw"><path d="M30 205H330M30 198v14M330 198v14" stroke="#ffd400" stroke-width="3"/><text id="pwt" x="180" y="234" text-anchor="middle" font-family="DM Mono,monospace" font-size="18" fill="#f4f1e8">6 ft</text></g>
+<g id="ph"><path d="M345 30V180M338 30h14M338 180h14" stroke="#ffd400" stroke-width="3"/><text id="pht" x="352" y="112" font-family="DM Mono,monospace" font-size="18" fill="#f4f1e8" transform="rotate(90 352 112)" text-anchor="middle">3 ft</text></g></g></svg>
+<p class="cap" id="pcap">No preview yet. It is drawn from the size and text it reads.</p></section>
+<section class="slip sheet" aria-label="Google Sheet, sample"><h3>Google Sheet row</h3><table><thead><tr><th>Order</th><th>Customer</th><th>Product</th><th>Size</th><th>Qty</th><th>Total</th><th>Pay</th><th>Status</th></tr></thead><tbody id="sheet"></tbody></table><p class="empty" id="sheet0">No rows yet.</p></section>
+<div class="two">
+<section class="slip q" aria-label="Designer queue"><h3>Designer queue</h3><p class="empty" id="q0">Nothing waiting. Complex orders land here.</p><ul id="q"></ul></section>
+<section class="slip books" aria-label="Accounting entry, sample"><h3>Accounting entry</h3><p class="empty" id="b0">No entry yet. It appears when the customer confirms.</p><dl id="b"></dl></section>
+</div>
+</div></div></div></section>
+
+<section class="trip" id="trip"><div class="wrap"><h2>Follow one order down the line</h2><p class="lead">Scroll to carry one job tag through all seven steps. Scroll back up and it rolls backwards.</p>
+<div class="stage" id="stage"><div class="belt" aria-hidden="true"><i id="beltf"></i></div>
+<div class="jt" id="jt" aria-hidden="true"><span id="jtt">Received</span></div>
+<ol class="sts">
+<li class="st" id="s1"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><path d="M8 10h92a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H34l-14 14V62H8z" fill="#f4f1e8" stroke="#10131c" stroke-width="3"/><g class="bars"><rect x="18" y="20" width="76" height="6" rx="3" fill="#10131c"/><rect x="18" y="32" width="58" height="6" rx="3" fill="#10131c"/><rect x="18" y="44" width="66" height="6" rx="3" fill="#10131c"/></g><g class="chips"><rect x="112" y="14" width="40" height="14" rx="3" fill="#00a6d6"/><rect x="112" y="34" width="40" height="14" rx="3" fill="#e0287a"/><rect x="112" y="54" width="40" height="14" rx="3" fill="#ffd400"/></g></svg></div><h3>Message in</h3><p>A group message arrives. The AI pulls out customer, product, size and quantity.</p></li>
+<li class="st" id="s2"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><rect class="pf" x="22" y="10" width="116" height="62" fill="#bfe3f2" stroke="#10131c" stroke-width="3" pathLength="1"/><path class="hill" d="M24 70l30-30 20 18 20-26 42 38z" fill="#2c6a86"/><circle class="sun" cx="116" cy="26" r="8" fill="#ffd400"/><path class="dm" d="M22 84H138M22 78v12M138 78v12" stroke="#e0287a" stroke-width="3" fill="none"/></svg></div><h3>Preview drawn</h3><p>A stock image and the exact size become a layout preview, sent back to the group.</p></li>
+<li class="st" id="s3"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><path class="fk" pathLength="1" d="M12 48H60M60 48L100 24H148M60 48L100 72H148" stroke="#10131c" stroke-width="3" fill="none"/><g class="gear" transform="translate(124 24)"><circle r="12" fill="#00a6d6" stroke="#10131c" stroke-width="3"/><path d="M0-18V18M-18 0H18M-13-13L13 13M13-13L-13 13" stroke="#10131c" stroke-width="3"/></g><rect class="des" x="108" y="58" width="40" height="28" rx="4" fill="#f4f1e8" stroke="#10131c" stroke-width="3"/><circle class="dd" cx="128" cy="72" r="5" fill="#10131c"/></svg></div><h3>Revisions</h3><p>Small text or size changes redraw by themselves. Design work goes to your designer.</p></li>
+<li class="st" id="s4"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><g class="qb"><rect x="16" y="12" width="90" height="8" rx="4" fill="#10131c"/><rect x="16" y="28" width="66" height="8" rx="4" fill="#10131c"/><rect x="16" y="44" width="78" height="8" rx="4" fill="#10131c"/></g><path d="M16 60H144" stroke="#10131c" stroke-width="3"/></svg><b class="cnt" id="cnt">INR 765</b></div><h3>Quote built</h3><p>Price comes from the size and specs in Google Sheets and goes out for a yes.</p></li>
+<li class="st" id="s5"><span class="dot"></span><div class="vis"><div class="modes"><span>UPI</span><span>Bank</span><span>Credit</span><span>COD</span></div></div><h3>Confirmed and logged</h3><p>The yes is recorded with the payment mode: UPI, bank transfer, credit or COD.</p></li>
+<li class="st" id="s6"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><rect x="10" y="26" width="140" height="44" rx="22" fill="#10131c"/><circle class="lm" cx="40" cy="48" r="13" fill="#ffd400"/><circle class="lm" cx="80" cy="48" r="13" fill="#00a6d6"/><circle class="lm" cx="120" cy="48" r="13" fill="#e0287a"/></svg></div><h3>Status moves</h3><p>Production, Ready, Dispatched. Each change updates the sheet and messages the customer.</p></li>
+<li class="st" id="s7"><span class="dot"></span><div class="vis"><svg viewBox="0 0 160 96" aria-hidden="true"><g class="lg"><rect x="14" y="10" width="132" height="14" fill="#bfe3f2" stroke="#10131c" stroke-width="2"/><rect x="14" y="30" width="132" height="14" fill="#f6c6dc" stroke="#10131c" stroke-width="2"/><rect x="14" y="50" width="132" height="14" fill="#ffe680" stroke="#10131c" stroke-width="2"/></g><path class="ck" d="M56 82l10 8 22-20" stroke="#0a8f5a" stroke-width="6" fill="none" stroke-linecap="round" pathLength="1"/></svg></div><h3>Books updated</h3><p>The confirmed order, invoice and payment status go to Zoho Books, Tally or QuickBooks.</p></li>
+</ol></div></div></section>
+
+<section class="honest" id="honest"><div class="wrap"><i class="cm a"></i><i class="cm b"></i><i class="cm c"></i><i class="cm d"></i>
+<div class="hb"><div class="tape" aria-hidden="true"></div><h2>How the messages are read, said plainly</h2>
+<p>Group messages are read through a messaging API such as Unipile. You link the number by scanning a QR code, the same way you link WhatsApp Web. This is not Meta's official business route. That is the only way to read orders inside a group, and it has a cost you should know about before you agree.</p>
+<p>WhatsApp may restrict a number that sends too much too fast. So I recommend a dedicated number for this, and every message the system sends is paced like a person typing it. Whether group reading works for your groups is the very first thing I test, before anything else is built.</p>
+<p class="nx2">That test is also why the first payment is small. Here is how the six days run.</p></div></div></section>
+
+<section class="plan" id="plan"><div class="wrap"><h2>Six days, three payments</h2>
+<div class="tl" id="tl"><div class="rail" aria-hidden="true"><i class="rf"></i><ol><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol></div>
+<ol class="tags">
+<li class="mt"><i class="str" aria-hidden="true"></i><div class="tg"><span class="day">Days 1 to 2</span><h3>Group messages in, read by AI</h3><p>Group reading is tested first on your own group. Then order messages are read and AI pulls out customer, product, exact sizes and dimensions, on a live test.</p><div class="bar" aria-hidden="true"><i class="fill"></i></div><b class="amt" data-n="3500">INR 3,500</b></div></li>
+<li class="mt"><i class="str" aria-hidden="true"></i><div class="tg"><span class="day">Days 3 to 5</span><h3>Previews, designer handoff, quote, approval</h3><p>A stock image from Shutterstock or an approved library becomes a layout preview. Small changes redraw by themselves. Design work reaches your designer, who uploads a manual preview, then automation resumes. Approval is captured and a quote is built in Google Sheets from size and specs.</p><div class="bar" aria-hidden="true"><i class="fill"></i></div><b class="amt" data-n="5500">INR 5,500</b></div></li>
+<li class="mt"><i class="str" aria-hidden="true"></i><div class="tg"><span class="day">Day 6</span><h3>Status, payment mode and accounting</h3><p>Confirmation and payment mode are logged. Production, Ready and Dispatched update the sheet and message the customer. Confirmed orders, invoices and payment status sync to your accounting software.</p><div class="bar" aria-hidden="true"><i class="fill"></i></div><b class="amt" data-n="3500">INR 3,500</b></div></li>
+</ol>
+<div class="tot"><b>INR 12,500</b><span>for all 6 days, in three parts</span></div>
+<ul class="inc"><li>30 days of fixes after handover</li><li>Handover docs so anyone can look after it</li><li>Runs in Google Sheets, Drive and Apps Script, or in n8n or Make, whichever fits your groups</li></ul></div></div></section>
+
+<section class="value" id="value"><div class="wrap"><h2>What this costs you if it does not work</h2>
+<div class="vg"><div class="big" id="big"><b>INR 12,500</b></div>
+<div class="vp"><p>Your post allows INR 12,500 to 37,500. I am asking for INR 12,500, the lowest you allow. You release each milestone only after you have tested it yourself, so a stage that does not work is a stage you do not pay for. The risk is mine, not yours.</p>
+<div class="range" id="range" aria-hidden="true"><i class="rg"></i><i class="mk"></i></div><p class="rl"><span>Your range, INR 12,500 to 37,500</span><span>My ask, INR 12,500</span></p></div></div>
+<p class="lead2">Some costs do not go through me, and you should see them before you say yes.</p></div></section>
+
+<section class="costs" id="costs"><div class="wrap"><h2>What sits outside the INR 12,500</h2><p class="lead">These three are billed by their own companies to your own accounts, so you see every charge and set the limits.</p>
+<ul class="hooks"><li><i class="hk" aria-hidden="true"></i><div class="tg"><h3>Messaging API</h3><p>The monthly fee of a service like Unipile that reads your group.</p></div></li><li><i class="hk" aria-hidden="true"></i><div class="tg"><h3>AI usage</h3><p>A small charge from Gemini or OpenAI for each message it reads.</p></div></li><li><i class="hk" aria-hidden="true"></i><div class="tg"><h3>Shutterstock</h3><p>Stock image licences, if you pick Shutterstock over an approved library.</p></div></li></ul></div></section>
+
+<section class="worry"><div class="wrap"><h2>Questions other bidders asked, and two more</h2><div class="qa">
+<details><summary>Which fields do you capture?</summary><p>Customer name, product, width, height and unit, quantity, the text on the design, which group it came from and who sent it. Later steps add the quote, the payment mode and the status. If a field is missing, the customer is asked for it in the group, and the order waits until it arrives.</p></details>
+<details><summary>Which WhatsApp provider reads the groups?</summary><p>A messaging API such as Unipile that links your number by QR code. It is not Meta's official business route, which is why I test group reading first and recommend a dedicated number.</p></details>
+<details><summary>What if the AI misreads a size?</summary><p>The preview is drawn from the size it read and sent back to the group, so a wrong number is visible before any money moves. The customer corrects it, and the preview redraws.</p></details>
+<details><summary>Who handles complex designs?</summary><p>Your designer. They get a card with the order, upload a manual preview, and the automation picks up from the approval step.</p></details>
+<details><summary>Where does it run?</summary><p>In Google Sheets, Drive and Apps Script, or in n8n or Make. We choose after the group reading test. Either way you own the files and the docs.</p></details></div></div></section>
+
+<section class="closing"><div class="wrap"><div class="bigreg" aria-hidden="true"><svg viewBox="0 0 200 200" width="200" height="200"><circle cx="100" cy="100" r="86" fill="none" stroke="#e0287a" stroke-width="4"/><circle cx="100" cy="100" r="52" fill="none" stroke="#00a6d6" stroke-width="4"/><circle cx="100" cy="100" r="14" fill="#ffd400"/></svg></div>
+<h2>Which accounting software do you use, and do orders come from one WhatsApp group or several?</h2><a class="reply" href="https://www.freelancer.com/projects/ai-automation/WhatsApp-Order-Automation/details">Reply on Freelancer</a></div></section>
+</main>
+<footer><div class="wrap"><p class="foot">A proposal by Smarak Kanjilal for the project post &ldquo;AI WhatsApp Order Automation&rdquo;. A concept made for this post, not the client's system. Every customer, product, price and accounting entry in the sample is invented. No real messages are sent.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="../shared/base.js" defer></script>
+<script src="logic.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
